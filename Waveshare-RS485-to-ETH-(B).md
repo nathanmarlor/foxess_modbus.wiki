@@ -1,6 +1,6 @@
 # Summary
 
-The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet (there's also a version which supports power-over-ethernet).
+The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. There's also a version which supports power-over-ethernet.
 
 It has no known limitations.
 

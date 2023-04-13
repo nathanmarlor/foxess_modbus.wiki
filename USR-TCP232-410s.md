@@ -12,4 +12,4 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
 # Setup
 
-We don't have any instructions on setting up this device! If you have one, please consider editing this page to help others.
+We don't have any instructions on setting up this device. If you have one, please consider editing this page to help others.

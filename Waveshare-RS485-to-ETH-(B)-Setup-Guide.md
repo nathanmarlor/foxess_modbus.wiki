@@ -2,10 +2,10 @@ This is a little quick start guide on how to set-up the [Waveshare RS485 TO ETH 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230366715-6557b754-9906-4a53-a716-0d0bcbfad8ad.png" width=40% height=40%>
 </p>
-You can set-up your device from the web interface (by simply browsing to the IP_ADDRESS of the device) or use the provided tool (recommended).
+You can set-up your device from the web interface (by simply browsing to the IP_ADDRESS of the device) or use the dedicated tool (recommended).
 
-I'll explain how to set it up using the dedicated tool.
-To do so, download VirCom_en.rar from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w) (make sure that the device is hooked up to you home network first), extract it and run the executable.
+I'll explain how to set it up using the tool.
+To do so, download the file _VirCom_en.rar_ from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w) (make sure that the device is hooked up to you home network first), extract it and run the executable.
 
 You'll be presented with this interface -> Click on the "Device" tab.
 <p align="center">
@@ -21,7 +21,7 @@ And finally you are presented with the "Device Settings" window.
 
 OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at end of this guide.
 
-Now, copy the following settings 
+Now, copy the following settings:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230365611-5fb44e45-eb85-4ee5-95cd-65766c7c1d80.png" width=100% height=100%>
 </p>
@@ -34,11 +34,11 @@ OPTIONAL: You can also enable the Multi-Host setting, not required for a simple 
   <img src="https://user-images.githubusercontent.com/4704172/230366542-2ee78ea6-aa1b-4399-b6e6-665a1e3709f7.png" width=100% height=100%>
 </p>
 
-Hit the "OK" button (the Advanced Setting window will close), and click on the "Modify Settings" button on the "Device Settings" window.
-Then click on "Restart Dev" and wait for it to become available again, connect to it and verify that all settings have been accepted.
+Hit the "OK" button (the Advanced Setting window will now close), and click on the "Modify Settings" button on the "Device Settings" window.
+Then click on "Restart Dev" and wait for it to restart and become available again, connect to it and verify that all settings have been accepted.
 
 OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will loose its settings (by clicking "Load Default").
-It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.
+[It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
 
 ---  Appendix ---
 

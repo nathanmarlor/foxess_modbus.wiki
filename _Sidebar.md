@@ -1,3 +1,4 @@
+- [[Direct Ethernet Connection to Inverter Guide]]
 - [[Modbus Wiring Guide]]
 - Modbus to Ethernet/WiFi adapters
     - [[USR-TCP232-410s]]

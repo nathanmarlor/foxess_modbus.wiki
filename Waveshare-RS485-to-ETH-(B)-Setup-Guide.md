@@ -1,7 +1,17 @@
-This is a little quick start guide on how to set-up the [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)).
+# Summary
+
+The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter. It has no known limitations.
+
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/4704172/230366715-6557b754-9906-4a53-a716-0d0bcbfad8ad.png" width=40% height=40%>
+  <img src="https://user-images.githubusercontent.com/4704172/230366715-6557b754-9906-4a53-a716-0d0bcbfad8ad.png" width=30% height=30%>
 </p>
+
+# Connections
+
+Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
+
+# Setup
+
 You can set-up your device from the web interface (by simply browsing to the IP_ADDRESS of the device) or use the dedicated tool (recommended).
 
 I'll explain how to set it up using the tool.

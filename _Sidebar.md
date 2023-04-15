@@ -5,6 +5,7 @@
     - [[USR-TCP232-410s]]
     - [[USR-W610]]
     - [[Waveshare RS485 to ETH (B)]]
+    - [[Other Ethernet Adapter|Other]]
   - Modbus to USB adapters
     - [[DSD TECH SH-U10]]
     - [[RUNCCI YUN USB to RS485 Converter]]

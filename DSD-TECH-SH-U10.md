@@ -1,7 +1,3 @@
-================
- Document Title
-================
-
 _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 # Summary

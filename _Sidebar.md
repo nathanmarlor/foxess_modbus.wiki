@@ -6,6 +6,6 @@
     - [[USR-W610]]
     - [[Waveshare RS485 to ETH (B)]]
   - Modbus to USB adapters
-    - [[DSD TECH SH U10]]
+    - [[DSD TECH SH-U10]]
     - [[RUNCCI YUN USB to RS485 Converter]]
    

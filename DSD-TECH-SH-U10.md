@@ -1,3 +1,5 @@
+_NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
+
 # Summary
 
 The [DSD TECH SH-U10](http://www.dsdtech-global.com/2018/01/sh-u10-spp.html) is a cheap but capable RS485 to USB converter.

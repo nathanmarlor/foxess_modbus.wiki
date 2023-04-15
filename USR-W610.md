@@ -1,3 +1,5 @@
+_NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
+
 # Summary
 
 The [USR-W610](https://www.pusr.com/news/serial-to-wifi-and-ethernet-converter-usr-w610.html) is an RS485 to ModbusTCP converter which supports Ethernet and WiFi. Although widely recommended it has severe limitations (some of which can be mitigating by configuring it to use UDP, see below) and is more expensive than alternatives.

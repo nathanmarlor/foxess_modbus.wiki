@@ -9,4 +9,5 @@
   - Modbus to USB adapters
     - [[DSD TECH SH-U10]]
     - [[RUNCCI YUN USB to RS485 Converter]]
+    - [[Other|Other Serial Adapter]]
    

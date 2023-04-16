@@ -37,7 +37,7 @@ This step depends on whether you've got a H1 or H3 inverter. **Check the manual 
 
 ### H1 Inverter
 
-![H1 inverter manual screenshot](https://user-images.githubusercontent.com/568104/232340265-b690e77f-720a-4157-a8d0-c282917b88bf.png)
+<img src="https://user-images.githubusercontent.com/568104/232340265-b690e77f-720a-4157-a8d0-c282917b88bf.png" alt="H1 inverter manual screenshot" width="500px"/>
 
 For the H1, you'll want to connect one wire to the "485A" connection (pin 4), and another to the "485B" connection (pin 3). Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
 
@@ -45,7 +45,7 @@ There are little grub screws on the sides of the pins.
 
 ### H3 Inverter
 
-![H3 inverter manual screenshot](https://user-images.githubusercontent.com/568104/232340350-f4d8f183-8d63-45d5-9936-e4e1065d53c7.png)
+<img src="https://user-images.githubusercontent.com/568104/232340350-f4d8f183-8d63-45d5-9936-e4e1065d53c7.png" alt="H3 inverter manual screenshot" width="500px"/>
 
 For the H3, you'll want to connect one wire to the "485A" connection (pin 1), and another to the "485B" connection (pin 2). These might also be called "Logger 485A" and "Logger 485B". **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
 

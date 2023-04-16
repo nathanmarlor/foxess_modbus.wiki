@@ -6,3 +6,57 @@ On the bottom of your FoxESS inverter is a large connector.
 
 This has many smaller pins inside of it. Two of the pins are for the CT clamp, which should already be attached. Two of the remaining pins are for an RS485 connection, which lets you communicate directly with the inverter using Modbus. If you wire these pins to a Modbus to USB or Modbus to Ethernet adapter, this lets Home Assistant fetch data from your inverter, and even write some settings back to it.
 
+## Preparation
+
+You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232 voltages.
+
+You'll also need some cabling to connect your adapter to your inverter. Twisted pair works best for long runs, and many people use a length of CAT5 ethernet cable, taking one of a twisted pair for the A connection, and its partner for the B connection. However, for short runs (a meter or two) even a length of cheap speaker cable will do.
+
+You'll also want a screwdriver set.
+
+## Power off your inverter
+
+First, turn off your inverter:
+
+1. Your installer should have installed a big mains switch somewhere between your inverter and the fuse board, or perhaps on the fuse board itself, which should be clearly marked. Turn this off.
+2. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
+3. If you have batteries, turn off the BMS.
+4. Wait for 10 seconds.
+
+See the video by William Eccles here:
+
+[![Video on disabling inverter power](http://img.youtube.com/vi/xBTtKaX-k14/0.jpg)](http://www.youtube.com/watch?v=xBTtKaX-k14)
+
+## Disassemble Clamp
+
+Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't tug the CT clamp cable too hard, as it might come out.
+
+Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool you can use a pair of flathead screwdrivers.
+
+## Connect cable
+
+This step depends on whether you've got a H1 or H3 inverter. **Check the manual which came with your inverter to be sure**, in case yours is different.
+
+### H1 Inverter
+
+![H1 inverter manual screenshot](https://user-images.githubusercontent.com/568104/232340265-b690e77f-720a-4157-a8d0-c282917b88bf.png)
+
+For the H1, you'll want to connect one wire to the "485A" connection (pin 4), and another to the "485B" connection (pin 3). Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
+
+There are little grub screws on the sides of the pins.
+
+### H3 Inverter
+
+![H3 inverter manual screenshot](https://user-images.githubusercontent.com/568104/232340350-f4d8f183-8d63-45d5-9936-e4e1065d53c7.png)
+
+For the H3, you'll want to connect one wire to the "485A" connection (pin 1), and another to the "485B" connection (pin 2). These might also be called "Logger 485A" and "Logger 485B". **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
+
+There are little grub screws on the sides of the pins.
+
+### Adapter 
+
+Connect the other ends of the wires to your adapter. Make sure you get them the right way around, see the pages linked in the sidebar for more info.
+
+## Reassemble
+
+Reassemble the clamp, and connect it back to your inverter, then power the inverter on.

@@ -14,6 +14,8 @@ We do not recommend purchasing this device.
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
+Connect the "485A" connection in the inverter's connector to the "A" terminal on the W610's RS485 connector, and the "485B" connection to the "B" terminal.
+
 # Setup
 
 1. Plug the USR-W610 into power wait 10-15 secs to for it to boot

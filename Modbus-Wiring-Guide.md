@@ -1,5 +1,3 @@
-TODO...
-
 On the bottom of your FoxESS inverter is a large connector.
 
 ![image](https://user-images.githubusercontent.com/568104/232339125-34d1e046-f667-40db-bbb7-6eccb04db99a.png)
@@ -8,7 +6,7 @@ This has many smaller pins inside of it. Two of the pins are for the CT clamp, w
 
 ## Preparation
 
-You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232 voltages.
+You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232) voltages.
 
 You'll also need some cabling to connect your adapter to your inverter. Twisted pair works best for long runs, and many people use a length of CAT5 ethernet cable, taking one of a twisted pair for the A connection, and its partner for the B connection. However, for short runs (a meter or two) even a length of cheap speaker cable will do.
 

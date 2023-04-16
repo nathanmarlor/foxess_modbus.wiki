@@ -1,3 +1,5 @@
+_NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
+
 ## Introduction
 
 Most H1 and H3 inverters have an ethernet socket on the bottom. The simplest way to connect Home Assistant to your inverter is by connecting a LAN cable directly to this socket.

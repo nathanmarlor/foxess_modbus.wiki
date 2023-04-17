@@ -18,6 +18,8 @@ Connect the "485A" connection in the inverter's connector to the "A" terminal on
 
 # Setup
 
+(Thanks to @StealthChesnut for figuring this out!)
+
 1. Plug the USR-W610 into power wait 10-15 secs to for it to boot
 2. Using a computer (or phone) with WiFi access search for and connect to the device's WiFi name. Normally USR-XXXX
 3. Open a browser and navigate to http://10.10.100.254 (normally printed on the back of the device)

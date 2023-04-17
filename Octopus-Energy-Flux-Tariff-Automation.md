@@ -6,18 +6,18 @@ First, read this / watch the youtube video for this article - it goes into how t
 
 
 You will need to set up 4x Time helpers:
-Flux Eco Start
-Flux Eco End
-Flux Peak Start
-Flux Peak End
+* Flux Eco Start
+* Flux Eco End
+* Flux Peak Start
+* Flux Peak End
 
 and 6x Utility Meters:
-Electricity Export eco
-Electricity Export day
-Electricity Export peak
-Electricity Import eco
-Electricity Import day
-Electricity Import peak
+* Electricity Export eco
+* Electricity Export day
+* Electricity Export peak
+* Electricity Import eco
+* Electricity Import day
+* Electricity Import peak
 
 Automation - copy and paste this into the new automation in step 3 from the article:
 ```

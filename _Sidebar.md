@@ -1,4 +1,4 @@
-- Connecting to your inverter:
+- Connecting to your inverter
   - [[Direct Ethernet Connection to Inverter]]
   - [[Modbus Wiring Guide]]
   - Modbus to Ethernet/WiFi adapters

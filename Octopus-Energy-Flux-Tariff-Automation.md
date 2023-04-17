@@ -1,4 +1,4 @@
-The following HA Automation may be useful for anyone on the same tariff. During the Peak the import and export rates are high, so rather than charge the battery you are better off exporting any surplus. As a bonus, if you also add the Utility Meters you create to the Energy Dashboard you get more detail in your energy graphs:
+The following HA Automation may be useful for anyone on the Octopus Energy Flux tariff. During the Peak the import and export rates are high, so rather than charge the battery you are better off exporting any surplus. As a bonus, if you also add the Utility Meters you create to the Energy Dashboard you get more detail in your energy graphs:
 ![image](https://user-images.githubusercontent.com/46853524/232501025-4ad3030c-81c2-45a3-a0b1-be75b1899f1d.png)
 
 Hopefully I've remembered everything!

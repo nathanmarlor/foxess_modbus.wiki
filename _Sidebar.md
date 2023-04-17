@@ -11,5 +11,5 @@
     - [[RUNCCI YUN USB to RS485 Converter]]
     - [[Other|Other Serial Adapter]]
 - How-To Articles
-  - [[Octopus Energy Flux Tariff Work Mode Automation]]
+  - [[Octopus Energy Flux Tariff Automation]]
    

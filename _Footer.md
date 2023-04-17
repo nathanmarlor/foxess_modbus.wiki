@@ -1,1 +1,1 @@
-**Disclaimer**: Any information on this wiki is informal advice, and is not supported nor endorsed by FoxESS. There is no warranty expressed or implied: you take sole responsibility for anything you do with your inverters.
+**Disclaimer**: Any information on this wiki is informal advice, and is not supported nor endorsed by FoxESS. There is no warranty expressed or implied: you take sole responsibility for everything you do with your inverters.

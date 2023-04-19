@@ -12,7 +12,7 @@ The [USR-TCP-410s](https://www.pusr.com/products/modbus-serial-to-ethernet-conve
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
-Connect the "485A" connection in the inverter's connector to the "A(~)" terminal on the W610's RS485 connector, and the "485B" connection to the "B(-)" terminal.
+Connect the "485A" connection in the inverter's connector to the "A(+)" terminal on the W610's RS485 connector, and the "485B" connection to the "B(-)" terminal.
 
 # Setup
 

@@ -12,7 +12,7 @@ The [USR-TCP-410s](https://www.pusr.com/products/modbus-serial-to-ethernet-conve
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
-Connect the "485A" connection in the inverter's connector to the "A(+)" terminal on the W610's RS485 connector, and the "485B" connection to the "B(-)" terminal.
+Connect the "485A" connection in the inverter's connector to the "A(+)" terminal on the 410S' RS485 connector, and the "485B" connection to the "B(-)" terminal.
 
 # Setup
 
@@ -55,9 +55,9 @@ The manual is [here](https://www.pusr.com/download/M4/USR-TCP232-410s-User-Manua
 
 # Troubleshooting
 
-* You can use an [IP scanner](https://www.advanced-ip-scanner.com/) to locate your 410S on the network, if you are unsure of the IP it's on
+* You can use an [IP scanner](https://www.advanced-ip-scanner.com/) to locate your 410S on the network, if you are unsure of the IP it's been assigned
 * Download annd install [modpoll](https://www.modbusdriver.com/modpoll.html#:~:text=modpoll%20is%20a%20command%20line,Linux%20PCs) to confirm your device and slave is working by running:
-```c:\path-to-modpoll\modpoll.exe -m tcp -p 502 -a 247 -t 3 -0 -1 -c 16 -r 11000 x.x.x.x.x``` where x.x.x.x is the IP address you noted earlier.
+```c:\path-to-modpoll\modpoll.exe -m tcp -p 502 -a 247 -t 3 -0 -1 -c 16 -r 11000 x.x.x.x``` where x.x.x.x is the IP address you noted earlier.
 You should get results something like this:
 ```root@netscan:~/modpoll/x86_64-linux-gnu# ./modpoll -m tcp -p 502 -a 247 -t 3 -0 -1 -c 10 -r 11000 192.168.0.41
 modpoll 3.10 - FieldTalk(tm) Modbus(R) Master Simulator

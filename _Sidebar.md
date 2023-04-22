@@ -11,6 +11,6 @@
     - [[RUNCCI YUN USB to RS485 Converter]]
     - [[Other|Other Serial Adapter]]
 - How-To Articles
-  - [[Migrating from StealthChesnut's HA-FoxESS-Modbus]
+  - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]
    

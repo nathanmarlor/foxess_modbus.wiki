@@ -1,1 +1,1 @@
-Welcome to the foxess_modbus wiki!
+See the sidebar on the right for a list of pages.

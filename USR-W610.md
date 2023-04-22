@@ -51,9 +51,11 @@ Connect the "485A" connection in the inverter's connector to the "A" terminal on
 
 <img src="https://user-images.githubusercontent.com/568104/231873576-db4623ab-bdaa-43ef-81d4-1dcfe75367c1.png" alt="Settings" width="500px"/>
 
-You now have the choice of whether to connect over TCP or UDP. **We strongly recommend using UDP**. The W610 is very slow to respond to queries when using TCP, but is reasonably fast with UDP. Whichever you choose, select the same option when setting up the device in Home Assistant.
+You now have the choice of whether to connect over TCP or UDP. **We strongly recommend using UDP**. The W610 is very slow to respond to queries when using TCP, but is reasonably fast with UDP. However, with UDP it cannot cope if multiple things try and query it at the same time, so if you need this, select TCP.
 
-If you have a firewall between your Home Assistant computer and the W610 you may beed to specifically allow UDP packets through. 
+Whichever you choose, select the same option when setting up the device in Home Assistant.
+
+If you have a firewall between your Home Assistant computer and the W610 you may need to specifically allow UDP packets through. 
 
 To use UDP:
 

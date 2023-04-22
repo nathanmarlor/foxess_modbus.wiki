@@ -51,7 +51,7 @@ Connect the "485A" connection in the inverter's connector to the "A" terminal on
 
 <img src="https://user-images.githubusercontent.com/568104/231873576-db4623ab-bdaa-43ef-81d4-1dcfe75367c1.png" alt="Settings" width="500px"/>
 
-You now have the choice of whether to connect over TCP or UDP. **We strongly recommend using UDP**. The W610 is very slow to respond to queries when using TCP, but is reasonably fast with UDP. However, with UDP it cannot cope if multiple things try and query it at the same time, so if you need this, select TCP.
+You now have the choice of whether to connect over TCP or UDP. **We strongly recommend using UDP**. The W610 is very slow to respond to queries when using TCP, but is reasonably fast with UDP. However, with UDP it sometimes struggles if multiple things try and query it at the same time, so you may need to use TCP in this case.
 
 Whichever you choose, select the same option when setting up the device in Home Assistant.
 

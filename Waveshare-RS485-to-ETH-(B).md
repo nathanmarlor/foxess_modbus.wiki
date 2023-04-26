@@ -54,9 +54,7 @@ Then click on "Restart Dev" and wait for it to restart and become available agai
 OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will loose its settings (by clicking "Load Default").
 [It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
 
----  Appendix ---
-
-- Firmware Upgrade:
+# Firmware Upgrade:
 
 From the "Device Settings" window, click on the Firmware/Config button (at the bottom).
 NOTE: You will find these same instructions on page 48-52 of the user manual you can find online (or [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w))

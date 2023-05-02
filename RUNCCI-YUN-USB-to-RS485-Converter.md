@@ -7,7 +7,7 @@ The [RUNCCI-YUN USB to RS485 Converter](https://www.amazon.co.uk/RUNCCI-RS485-Co
 We're not sure what the capabilities of this device are, but we haven't had any reported issues.
 
 <p align="center>
-    <img src="https://user-images.githubusercontent.com/568104/231879484-5df49b8d-90d2-4813-b3a5-fc5f79def2de.png" width="30%"/>
+    <img src="https://user-images.githubusercontent.com/568104/235657484-9c3a3099-0d82-458d-b710-f7e1a1e71073.png" width="30%"/>
 </p>
 
 # Connections

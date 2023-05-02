@@ -8,7 +8,7 @@ The Elfin EW11A RS485 Modbus to WiFi connector is a neat, cheap RS485 to WiFi co
 
 We're not sure what the capabilities of this device are, but we haven't had any reported issues.
 
-<p align="center>
+<p align="center">
     <img src="https://user-images.githubusercontent.com/568104/235657484-9c3a3099-0d82-458d-b710-f7e1a1e71073.png" width="30%"/>
 </p>
 

@@ -7,7 +7,7 @@ The [USR-W610](https://www.pusr.com/news/serial-to-wifi-and-ethernet-converter-u
 We do not recommend purchasing this device.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/568104/231866549-155a3fa0-e7a2-4296-b6ee-48bd8c2acac1.png" width=30% height=30%>
+  <img src="https://user-images.githubusercontent.com/568104/231866549-155a3fa0-e7a2-4296-b6ee-48bd8c2acac1.png" width="30%"/>
 </p>
 
 # Connections

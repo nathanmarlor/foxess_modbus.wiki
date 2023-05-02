@@ -25,6 +25,7 @@ Connect the "485A" connection in the inverter's connector to the "A(+)" terminal
 
 You'll first see the status screen:
 ![410s_status](https://user-images.githubusercontent.com/115465775/233042026-ae39939a-37aa-42ca-b333-bc16e617273c.png)
+NB - you will see a much shorter run time, the TX and RX counts will be zero, and the Conn Status Ethernet (A) will be IDLE / IDLE since you haven't connected it to anything yet.
 
 You want to click on the IP Config button on the left to get to this screen:
 ![410s_ip_config](https://user-images.githubusercontent.com/115465775/233042038-3745d50e-0091-4fdf-a03a-6e20e05355d1.png)

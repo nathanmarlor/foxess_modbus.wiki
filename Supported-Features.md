@@ -1,4 +1,4 @@
-_Note: This page is linked to from the integration. Do not remove or rename_
+_Note: This page is linked to from the integration. Do not remove or rename!_
 
 We support different sets of features for different inverters, depending on how you are connected to your inverter.
 

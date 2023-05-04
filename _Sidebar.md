@@ -1,4 +1,5 @@
 - Connecting to your inverter
+  - [[Supported Features]]
   - [[Direct Ethernet Connection to Inverter]]
   - [[Modbus Wiring Guide]]
   - Modbus to Ethernet/WiFi adapters

@@ -2,7 +2,7 @@
   - [[Direct Ethernet Connection to Inverter]]
   - [[Modbus Wiring Guide]]
   - Modbus to Ethernet/WiFi adapters
-    - [[Elfin EW1X]]
+    - [[Elfin EW11]]
     - [[USR-TCP232-410s]]
     - [[USR-W610]]
     - [[Waveshare RS485 to ETH (B)]]

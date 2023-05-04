@@ -1,4 +1,3 @@
-- [[FAQs]]
 - Connecting to your inverter
   - [[Direct Ethernet Connection to Inverter]]
   - [[Modbus Wiring Guide]]
@@ -15,4 +14,4 @@
 - How-To Articles
   - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]
-   
+- [[FAQs]]

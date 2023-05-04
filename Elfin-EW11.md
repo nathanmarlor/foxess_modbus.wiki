@@ -2,7 +2,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 # Summary
 
-The Elfin EW10/EW10A and EW11/EW11A RS485 Modbus to WiFi connectors are a family of neat, cheap RS485 to WiFi converters.
+The Elfin EW11/EW11A RS485 Modbus to WiFi connector is neat, cheap RS485 to WiFi converter.
 
 They are also available under a number of other brands, including:
 

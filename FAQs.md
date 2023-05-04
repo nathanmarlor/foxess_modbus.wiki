@@ -1,4 +1,4 @@
-### Why do PV1 Power Total / Grid Consumption Total / Feed-in Total / etc show "Unknown"
+### Why do PV1 Power Total / Grid Consumption Total / Feed-in Total / etc show "Unknown"?
 
 (And yet other sensors are showing correct data).
 

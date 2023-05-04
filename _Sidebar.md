@@ -1,3 +1,4 @@
+- [[FAQs]]
 - Connecting to your inverter
   - [[Direct Ethernet Connection to Inverter]]
   - [[Modbus Wiring Guide]]

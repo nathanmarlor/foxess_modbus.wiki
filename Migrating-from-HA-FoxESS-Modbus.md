@@ -1,27 +1,59 @@
-NOTE: When transferring away from the StealthChestnut HA-FoxESS-Modbus version, before installing this integration please remove the modbus: include from the configuration.yaml, it will look similar to this (depending on the path you chose)
+NOTE: When migrating from the StealthChestnut HA-FoxESS-Modbus version, _**before**_ installing this integration please remove the modbus: include from the configuration.yaml, it will look similar to this (depending on the path you chose)
 
 ```yaml
 modbus: !include custom_components/foxmodbuslan/modbusUSB.yaml
 ```
 
-AND if you have added the custom sensors Battery Discharge, Battery Charge, Grid Consumption (example listed below), remove them from your configuration.yaml as they are now provided from within the integration.
+You will likely have created the custom sensors Battery Discharge, Battery Charge, Grid Consumption (examples shown below), please remove them from your configuration.yaml as these sensor names are now provided within the integration.
 
 ```yaml
-  - name: "Battery Discharge"
-    device_class: "power"
-    unit_of_measurement: "kW"
-    state: >
-       {% if (states('sensor.battery_discharge_power') | float(default=0) ) > 0 %}
-       {{ states('sensor.battery_discharge_power') | float(default=0) * 1 }}
-       {% else %}
-       0
-       {% endif %}
+    - name: "Battery Discharge"
+      device_class: "power"
+      unit_of_measurement: "kW"
+      state: >
+          {% if (states('sensor.battery_discharge_power') | float(default=0) ) > 0 %}
+          {{ states('sensor.battery_discharge_power') | float(default=0) * 1 }}
+          {% else %}
+          0 
+          {% endif %}
+    - name: "Battery Charge"
+      device_class: "power"
+      unit_of_measurement: "kW"
+      state: >
+          {% if (states('sensor.battery_discharge_power') | float(default=0) ) < 0 %}
+          {{ states('sensor.battery_discharge_power') | float(default=0) * -1 }}
+          {% else %}
+          0 
+          {% endif %}
+    - name: "Grid Consumption"
+      device_class: "power"
+      unit_of_measurement: "kW"
+      state: >
+          {% if (states('sensor.grid_ct') | float(default=0) ) < 0 %}
+          {{ states('sensor.grid_ct') | float(default=0) * -1 }}
+          {% else %}
+          0 
+          {% endif %}
 ```
-Note: this integration adds **sensor.feed_in_energy_total** - this is the export energy reported since the inverter was installed and **sensor.feed_in_energy_today** which is the export energy reported for today. 
-If you choose to allow this integration to update the energy dashboard automatically it will use these sensors, however if you choose to leave it using the old energy dashboard configuration using Utility meter (feedin_daily) or Riemann sum (feedin_sum) methods - you must change any reference in your configuration.yaml from the old format **sensor.feed_in_power** and replace it with the new **sensor.feed_in**
 
-Changes to the energy dashboard will not effect your older energy statistics.
+### Note: Dashboard Auto-Update
+To ensure you maintain consistent dashboard statistics it is recommended you keep your existing energy dashboard settings and _**do not**_ auto-update.
 
-Save the configuration.yaml, Check Configuration is OK and Restart Home Assistant
+In order to do this please ensure you have removed the template sensors mentioned above, however you **_must_** leave all other pre-existing utility meters and Riemann sum sensors in place, do not remove them as these contain your historical statistics.
+
+This integration adds **sensor.feed_in_energy_total** - (export energy reported since the inverter installed) and **sensor.feed_in_energy_today** (export energy reported for today) - but we need to retain a working feedin_sum and utility meter to maintain your old export statistics.
+
+In configuration.yaml change your **sensor.feed_in_power** template as follows -
+
+```yaml
+    - name: "Feed In Power"
+      unique_id: foxess_inv1_feed_in_power
+      device_class: "power"
+      unit_of_measurement: "kW"
+      state: {{ states('sensor.feed_in') | float(default=0) }}
+```
+_NB: the state: line has changed as the source sensor has changed from grid_ct to sensor.feed_in_
+
+Make sure that configuration.yaml is saved, and check the config is good by going to Developer Tools, and click 'CHECK CONFIGURATION' before you Restart Home Assistant
 
 Now install the FoxESS modbus integration via HACS

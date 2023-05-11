@@ -37,11 +37,11 @@ You will likely have created the custom sensors Battery Discharge, Battery Charg
 ```
 
 ### Note: Dashboard Auto-Update
-To ensure you maintain consistent dashboard statistics it is recommended you keep your existing energy dashboard settings and _**do not**_ auto-update.
+To ensure you maintain consistent dashboard statistics it is recommended you keep your existing energy dashboard settings and _**do not**_ select auto-update.
 
-In order to do this please ensure you have removed the template sensors mentioned above, however you **_must_** leave all other pre-existing utility meters and Riemann sum sensors in place, do not remove them as these contain your historical statistics.
+In order to do this please ensure you have removed the template sensors mentioned above, you **_must_** leave all other pre-existing utility meters and Riemann sum sensors in place, **do not* remove them as these contain your historical statistics.
 
-This integration adds **sensor.feed_in_energy_total** - (export energy reported since the inverter installed) and **sensor.feed_in_energy_today** (export energy reported for today) - but we need to retain a working feedin_sum and utility meter to maintain your old export statistics.
+This integration adds **sensor.feed_in_energy_total** - (export energy reported since the inverter installed) and **sensor.feed_in_energy_today** (export energy reported for today) - however we need to retain a working feedin_sum and utility meter to retain your export statistics.
 
 In configuration.yaml change your **sensor.feed_in_power** template as follows -
 

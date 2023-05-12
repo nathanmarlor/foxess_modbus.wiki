@@ -6,6 +6,8 @@ This integration exposes some inverter controls (Work Mode, Change MinSoc, MaxSo
 
 For this example a user would like their inverter to automatically change to 'Feed-In First' mode at (say) 9am each day which would let them maximise their export potential on products like Octopus Flux, returning to 'Self Use' at (say) 5pm.
 
+The automation checks first that the work mode isn't already selected to minimise unnecessary writes to the inverter.
+
 The YAML code would look like this
 
 ```

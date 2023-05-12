@@ -1,4 +1,4 @@
-This page is a work in progress, just beginning.
+This page is a work in progress, just beginning - I will add more visual and helper instructions shortly, however if you copy the yaml code below into a blank  automation (Settings, Automation & Scenes) it will perform as described.
 
 This integration exposes some inverter controls (Work Mode, Change MinSoc, MaxSoc) that can be modified automatically in Home Assistant to meet certain conditions.
 

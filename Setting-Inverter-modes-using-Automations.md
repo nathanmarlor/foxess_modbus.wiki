@@ -47,6 +47,9 @@ then click on the green **'+ Choose Entity'** button and choose **'Work Mode'**
 
 Click in the **'State'** box and choose _**'Feed-in First'**_
 
+![6](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/a290656b-ff2a-44fa-9ca7-a9a2f41ece32)
+
+
 At the very bottom of the screen where it says **'Else:'**
 
 Click **'+ ADD ACTION'** and select **'If-Then'** from the list
@@ -56,6 +59,8 @@ Under the __**'If*:'**__ select **(+ Add Condition)**, choose **'State'** from t
 In the Entity box enter **'Work Mode'** and choose the entity it gives.
 
 Click on the **'State'** box and choose _**'Feed-in First'**_
+
+![7](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/7865aa11-5b32-41a1-84d3-6a0dbbb74f7f)
 
 In the __**'Then*:'**__ section underneath, select **(+ Add Condition)**, choose **'Call Service'** from the list
 

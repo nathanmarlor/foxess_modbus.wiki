@@ -29,7 +29,7 @@ Under the __**'If*:'**__ select **(+ Add Condition)**, choose **'Time'** from th
 
 In the **'Before'** section, set the time to be **"04:59:00 PM"** [This will be the time 'before' which this action will pass]
 
-In the __**'Then*:'**__ section underneath, select **(+ Add Condition)**, choose **'If-Then'** again from the list
+In the __**'Then*:'**__ section underneath, select **(+ Add Action)**, choose **'If-Then'** again from the list
 
 Under the __**'If*:'**__ select **(+ Add Condition)**, choose **'State'** from the list
 
@@ -39,18 +39,18 @@ Click on the **'State'** box and choose _**'Self Use'**_
 
 ![5](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/983c7617-00e1-40ea-bc38-ab6a596d2e74)
 
-In the __**'Then*:'**__ section underneath, select **(+ Add Condition)**, choose **'Call Service'** from the list
+In the __**'Then*:'**__ section underneath, select **(+ Add Action)**, choose **'Call Service'** from the list
 
 In the Service name enter **'Select: Select'** and choose that option in the list
 
 then click on the green **'+ Choose Entity'** button and choose **'Work Mode'**
 
-Click in the **'State'** box and choose _**'Feed-in First'**_
+Click in the **'Option'** box and choose _**'Feed-in First'**_
 
 ![6](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/a290656b-ff2a-44fa-9ca7-a9a2f41ece32)
 
 
-At the very bottom of the screen where it says **'Else:'**
+At the very bottom of the screen click where it says **'Add else:'**
 
 Click **'+ ADD ACTION'** and select **'If-Then'** from the list
 
@@ -62,13 +62,15 @@ Click on the **'State'** box and choose _**'Feed-in First'**_
 
 ![7](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/7865aa11-5b32-41a1-84d3-6a0dbbb74f7f)
 
-In the __**'Then*:'**__ section underneath, select **(+ Add Condition)**, choose **'Call Service'** from the list
+In the __**'Then*:'**__ section underneath, select **(+ Add Action)**, choose **'Call Service'** from the list
 
 In the Service name enter **'Select: Select'** and choose that option in the list
 
 then click on the green **'+ Choose Entity'** button and choose **'Work Mode'**
 
-Click in the **'State'** box and choose **'Self Use'**
+Click in the **'Option'** box and choose **'Self Use'**
+
+![1](https://github.com/nathanmarlor/foxess_modbus/assets/113460294/d5fba7cd-b321-4070-bd17-f72f22830222)
 
 Click **SAVE** in the bottom right corner, give it a name _**'Work Mode Change'**_ and enter a description _**'This automation changes the inverter work mode to feed in first at 9am and back to self use at 5pm'**_
 

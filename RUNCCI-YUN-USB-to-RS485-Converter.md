@@ -22,15 +22,14 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 + Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
 + Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
 
-<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg">
+<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="400">
 
 + Replace the Meter/CT/RS485 connector body and seal and tighten the nut, taking care not to rotate or damage the CT clamp or RS-485 cables or connections
 + At the other end, connect the orange wire to the RS-485 B input on the USB adatper
 + Connect the white + orange wire to the RS-485 A input on the USB adapter
 + Plug in the Meter/CT/RS485 connector and power up the inverter
 
-<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg">
-
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" height="400">
 
 Note: the pictures show the connections for H1 doubled up using orange and blue but you only need to connect the orange / white + orange wires.
 

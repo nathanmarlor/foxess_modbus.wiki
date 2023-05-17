@@ -22,6 +22,7 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 <br>
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="170">
 <br>
+
 + Thread the network cable through the connector cap, grommet and body, taking care not to damage the CT clamp cable or connections
 + The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe
 + Connect the orange wire to pin 3 of the com connector. This is RS-485-B
@@ -30,6 +31,7 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 <br>
 <img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="170">
 <br>
+
 + At the other end, connect the orange wire to the RS-485 B input on the USB adatper
 + Connect the orange + white wire to the RS-485 A input on the USB adapter
 

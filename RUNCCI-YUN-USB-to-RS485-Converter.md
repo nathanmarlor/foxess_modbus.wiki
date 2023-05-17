@@ -18,6 +18,14 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
 <img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="100">
 
++ Take a suitable length of network cable and cut off the RJ-45 connectors on each end
++ Strip back a length of the outer sheath, taking care not to damage the cables inside
++ The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe
++ Choose a colour and connect the wire to pin 3 of the com connector (shown above). This is RS-485-B
++ Connect the same colour + white to pin 4 of the com connector (shown above). This is RS-485-A
++ At the other end, connect the solid colour cable to the RS-485 B input on the USB adatper
++ Connect the colour + white to the RS-485 A input on the USB adapter
+
 # Setup
 
 Simply plug the device into a USB port on your Home Assistant host. The device will appear as /dev/ttyUSB0.

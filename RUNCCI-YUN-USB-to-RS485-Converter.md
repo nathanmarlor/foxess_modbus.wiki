@@ -19,11 +19,11 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 + Power off, remove and dis-assemble the com connector
 + Take a suitable length of network cable and cut off the RJ-45 connectors on each end
 + Strip back a length of the outer sheath, taking care not to damage the cables inside
++ Thread the network cable through the connector cap, grommet and body, taking care not to damage the CT clamp cable or connections
++ The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg">
 
-+ Thread the network cable through the connector cap, grommet and body, taking care not to damage the CT clamp cable or connections
-+ The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe
 + Connect the orange wire to pin 3 of the com connector. This is RS-485-B
 + Connect the orange + white wire to pin 4 of the com connector. This is RS-485-A
 + Replace the com connector body, grommet and tighten the nut, taking care not to damage the CT clamp or RS-485 cables or connections

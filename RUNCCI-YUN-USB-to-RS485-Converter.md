@@ -14,25 +14,25 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 
 [[See this guide|Modbus-Wiring-Guide]] and follow the instructions below when wiring:
 
-+ Power off your inverter, remove the Meter/CT/RS485 connector and dis-assemble (use the blue H shaped tool supplied with your inverter), taking care not to damage the cable for your CT clamp
-+ Take a suitable length of UTP network cable and cut off the RJ-45 connectors on each end
++ Power off your inverter, remove the Meter/CT/RS485 connector and dis-assemble it using the blue H shaped tool supplied with your inverter, taking care not to damage the cable for your CT clamp
++ Take a suitable length of spare UTP network cable and cut off the RJ-45 connectors on each end
 + Thread the network cable through the Meter/CT/RS485 connector nut, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside
-+ The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe. Remove about 1cm of insulation from the orange and orange + white wires. You can fold or cut the remaining wires back to the sheath and tape them if you wish
++ The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white + orange wires and twist the conductors together. Fold or cut the remaining wires back to the sheath and tape them
 + Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
-+ Connect the orange + white wire to the 485A pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
++ Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg">
 
 + Replace the Meter/CT/RS485 connector body and seal and tighten the nut, taking care not to rotate or damage the CT clamp or RS-485 cables or connections
 + At the other end, connect the orange wire to the RS-485 B input on the USB adatper
-+ Connect the orange + white wire to the RS-485 A input on the USB adapter
-+ Connect the Meter/CT/RS485 connector and power up the inverter
++ Connect the white + orange wire to the RS-485 A input on the USB adapter
++ Plug in the Meter/CT/RS485 connector and power up the inverter
 
 <img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg">
 
 
-Note: the pictures show the connections for H1 doubled up using orange and blue but you only need to connect the orange wires.
+Note: the pictures show the connections for H1 doubled up using orange and blue but you only need to connect the orange / white + orange wires.
 
 # Setup
 

@@ -14,17 +14,17 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 
 [[See this guide|Modbus-Wiring-Guide]] and follow the instructions below when wiring:
 
-+ Power off your inverter, remove the com connector and dis-assemble (use the blue C shaped tool supplied with your inverter)
++ Power off your inverter, remove the com connector and dis-assemble (use the blue C shaped tool supplied with your inverter), taking care not to damage the cable for your CT clamp
 + Take a suitable length of network cable and cut off the RJ-45 connectors on each end
 + Strip back a length of the outer sheath, taking care not to damage the cables inside
-+ Thread the network cable through the connector cap, grommet and body, taking care not to damage the CT clamp cable or connections
++ Thread the network cable through the connector nut, seal and body
 + The cables are twisted pairs, each with a coloured wire and the same colour with a white stripe
 + Connect the orange wire to pin 3 of the com connector. This is RS-485-B
 + Connect the orange + white wire to pin 4 of the com connector. This is RS-485-A
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg">
 
-+ Replace the com connector body, grommet and tighten the nut, taking care not to damage the CT clamp or RS-485 cables or connections
++ Replace the com connector body and seal and tighten the nut, taking care not to damage the CT clamp or RS-485 cables or connections
 + At the other end, connect the orange wire to the RS-485 B input on the USB adatper
 + Connect the orange + white wire to the RS-485 A input on the USB adapter
 

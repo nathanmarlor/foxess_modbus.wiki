@@ -11,6 +11,7 @@
   - Modbus to USB adapters
     - [[DSD TECH SH-U10]]
     - [[RUNCCI YUN USB to RS485 Converter]]
+    - [[Waveshare USB to RS485 (B)]]
     - [[Other|Other Serial Adapter]]
 - How-To Articles
   - [[Migrating from HA-FoxESS-Modbus]]

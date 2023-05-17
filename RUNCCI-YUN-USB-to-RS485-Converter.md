@@ -19,14 +19,14 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 + Thread the network cable through the Meter/CT/RS485 connector nut, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside
 + The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white + orange wires and twist the conductors together. Fold or cut the remaining wires back to the sheath and tape them
-+ Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
-+ Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
++ Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
++ Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="400">
 
 + Replace the Meter/CT/RS485 connector body and seal and tighten the nut, taking care not to rotate or damage the CT clamp or RS-485 cables or connections
-+ At the other end, connect the orange wire to the RS-485 B input on the USB adatper
-+ Connect the white + orange wire to the RS-485 A input on the USB adapter
++ At the other end, connect the white + orange wire to the RS-485 A input on the USB adapter
++ Connect the orange wire to the RS-485 B input on the USB adatper
 + Plug in the Meter/CT/RS485 connector and power up the inverter
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" height="400">

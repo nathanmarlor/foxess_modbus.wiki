@@ -14,6 +14,10 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
+<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="170">
+
+<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="100">
+
 # Setup
 
-We don't have any instructions on setting up this device. If you have one, please consider editing this page to help others.
+Simply plug the device into a USB port on your Home Assistant host. The device will appear as /dev/ttyUSB0.

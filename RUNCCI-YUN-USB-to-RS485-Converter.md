@@ -12,11 +12,9 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 
 # Connections
 
-Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
+[[See this guide|Modbus-Wiring-Guide]] and follow the instructions below when wiring:
 
-
-
-+ Power off, remove and dis-assemble the com connector
++ Power off your inverter, remove the com connector and dis-assemble (use the blue C shaped tool supplied with your inverter)
 + Take a suitable length of network cable and cut off the RJ-45 connectors on each end
 + Strip back a length of the outer sheath, taking care not to damage the cables inside
 + Thread the network cable through the connector cap, grommet and body, taking care not to damage the CT clamp cable or connections

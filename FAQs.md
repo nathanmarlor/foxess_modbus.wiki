@@ -8,7 +8,7 @@ For some reason, Home Assistant needs to see a number of power values before it 
 
 ### How do I configure the update frequency of some sensors? I'm worried about network traffic / bloating Home Assistant's database
 
-This integration reads multiple registers at a time (rather than one at a time, as StealthChesnut's integration does). With a good adapter (i.e. not the W610), we're able to read all registers in 2 reads. It's therefore significantly cheaper to read a register than to avoid reading it. We also only tell HA that we've updated a sensor if its value has actually changed, so reading a sensor which isn't changing is practically free.
+This integration reads multiple registers at a time (rather than one at a time, as StealthChesnut's integration does). With a good adapter (i.e. not the W610), we're able to read all registers in 2 read operations. It's therefore significantly cheaper to read a register than to avoid reading it. We also only tell HA that we've updated a sensor if its value has actually changed, so reading a sensor which isn't changing is practically free.
 
 If you're still seeing too many values added to Home Assistant's database from sensors which change a lot (e.g. PV1 Power), there's an option under "CONFIGURE" to round and filter the worst-offending sensors, which should significantly improve the situation.
 

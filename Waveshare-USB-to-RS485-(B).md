@@ -5,7 +5,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 The [Waveshare USB to RS485 (B)](https://www.waveshare.com/usb-to-rs485-b.htm) is a cheap and industrial RS485 to USB converter.
 
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/568104/231877618-63afdb15-eb06-4b85-a21b-aea6f53ce9b1.png" width="40%"/>
+    <img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/8e84fcec-76e3-43db-910f-181a77811d30" width="40%"/>
 </p>
 
 # Connections

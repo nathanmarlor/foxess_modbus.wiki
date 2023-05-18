@@ -10,9 +10,11 @@ This method of connection to your inverter is more powerful than [[Connecting a 
 
 ## Preparation
 
+On the front panel of the inverter, go to Settings -> Communication -> RS485 -> Device ID and check the slave ID for the inverter is set to 247 (in some cases, it seems to default to 000). The password is "0000" if required.
+
 You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232) voltages.
 
-You'll also need some cabling to connect your adapter to your inverter. Twisted pair works best for long runs, and many people use a length of CAT5 ethernet cable, taking one of a twisted pair for the A connection, and its partner for the B connection. However, for short runs (a meter or two) even a length of cheap speaker cable will do.
+You'll also need some cabling to connect your adapter to your inverter. Twisted pair works best for long runs, and many people use a length of CAT5 ethernet cable, taking one of a twisted pair for the A connection, and its partner for the B connection. Be aware however that CAT5 can be brittle and might snap around the grub screws. For short runs (a meter or two) even a length of cheap speaker cable will do.
 
 You'll also want a screwdriver set.
 
@@ -22,7 +24,7 @@ First, turn off your inverter:
 
 1. Your installer should have installed a big mains switch somewhere between your inverter and the fuse board, or perhaps on the fuse board itself, which should be clearly marked. Turn this off.
 2. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
-3. If you have batteries, turn off the BMS.
+3. If you have batteries, turn off the BMS: press the power button then flip the circuit breakers off (to the left)
 4. Wait for 10 seconds.
 
 See the video by William Eccles here:
@@ -34,6 +36,10 @@ See the video by William Eccles here:
 Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't tug the CT clamp cable too hard, as it might come out.
 
 Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool you can use a pair of flathead screwdrivers.
+
+<img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/acdd66a6-7448-4631-9473-3c6b43ccc920.jpg" width="300px"/>
+<img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/225702e8-e192-4baf-9013-5a8eef8d47d4.jpg" width="300px"/>
+<img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/599dcf26-2a1e-40a8-8886-d0bbf04b23d8.jpg" width="300px"/>
 
 ## Connect cable
 
@@ -61,4 +67,8 @@ Connect the other ends of the wires to your adapter. Make sure you get them the 
 
 ## Reassemble
 
-Reassemble the clamp, and connect it back to your inverter, then power the inverter on.
+Reassemble the clamp, and connect it back to your inverter, then power the inverter on:
+
+1. Flip the fuses on the BMS to the right, then press the power button
+2. Turn on the DC side of the inverter, doing the opposite of what you did to turn it off
+3. Turn on the AC side of the inverter

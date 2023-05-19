@@ -12,8 +12,8 @@ This integration reads multiple registers at a time (rather than one at a time, 
 
 If you're still seeing too many values added to Home Assistant's database from sensors which change a lot (e.g. PV1 Power), there's an option under "CONFIGURE" to round and filter the worst-offending sensors, which should significantly improve the situation.
 
-### How do I change my inverter settings?
+### How do I change my inverter settings ?
 
-(For example, change the IP address of the inverter, or change from a direct LAN connection to an RS485 adapter).
+(For example, change the IP address of the inverter, change from a direct LAN connection to an RS485 adapter, or add another inverter).
 
 In Home Assistant, go to Settings -> Devices and Services. Some settings can be changed by clicking "CONFIGURE". Otherwise, remove and re-add the integration by clicking the 3 dots in the lower right, then Delete, and re-add using "ADD INTEGRATION" in the bottom right. As long as you keep the friendly name for your inverter(s) the same, your sensors and their history (and any customisations you've made) won't be lost.

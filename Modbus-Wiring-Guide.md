@@ -22,6 +22,8 @@ You'll also want a screwdriver set.
 
 First, turn off your inverter:
 
+NOTE: Turning off the inverter might cause some settings to get lost! On powering back on, if there are no error messages and status is 'Normal' but the inverter does not supply power, ensure the CT setting has not been lost ([video](https://www.youtube.com/watch?v=WoOPmAlFTuc)): Using the menus, Settings -> Feature -> Meter/CT - make sure it's set to CT and not Disable.
+
 1. Your installer should have installed a big mains switch somewhere between your inverter and the fuse board, or perhaps on the fuse board itself, which should be clearly marked. Turn this off.
 2. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
 3. If you have batteries, turn off the BMS: press the power button then flip the circuit breakers off (to the left)

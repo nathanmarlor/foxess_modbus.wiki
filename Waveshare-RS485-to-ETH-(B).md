@@ -21,7 +21,13 @@ You can set-up your device from the web interface (by simply browsing to the IP_
 I'll explain how to set it up using the tool.
 To do so, download the file _VirCom_en.rar_ from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w) (make sure that the device is hooked up to you home network first), extract it and run the executable.
 
-You'll be presented with this interface -> Click on the "Device" tab.
+Windows Defender may ask you to allow Vircom on your network, click Allow access (you'll need to be Admin for this).
+
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/485f7837-2bf9-4bfe-85f9-a8b57931a020" width=40% height=40%>
+</p>
+
+You'll be then presented with this interface -> Click on the "Device" tab.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230362254-8221407c-390b-45cb-b0a2-3598fbda6f90.png" width=100% height=100%>
 </p>
@@ -73,9 +79,25 @@ Now select "Webpage directly download mode" radio button and select the folder c
 Hit Download again.
 Wait 30 seconds. Restart. Done. (you can verify the new FW has been flashed by going to the "Device Settings" window and check under the "Device Info" section that the "Firmware version" matches the one you just flashed).
 
+
+# Change device user & password ("Modify Key")
+
+This is useful in case you want to protect your settings from being changed by someone else accessing the device on your network.
+
+From the main page. click on the "Modify Key" button, insert old key ("123456") and insert the new one (twice), now hit OK.
+
+![image](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/ed1e6215-e0bc-494e-806d-7779de2144a7)
+
+Now click on the "More Advanced Settings..." button and select the chechbox for "Modify settings will need key" option, under the "Fuction Selection" section.
+
+![image](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a)
+
+Hit OK again, and now press the "Modify Settings" button on the main page to save and exit, you'll be now prompted to insert the new "Key" (aka passkey).
+From now on you'll need to insert the "Key" whenever you make changes to your settings.
+
 [WIP]
-- Change device user & password ("Modify Key")
 - Clear up confusion on Save/Load Default setting
 
 ________________________________________________________
+Guide created by Pietro Pasquero.
 Thanks to Gianfranco Falco who helped me with this.

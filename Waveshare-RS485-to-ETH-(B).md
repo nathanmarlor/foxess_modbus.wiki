@@ -24,7 +24,7 @@ To do so, download the file _VirCom_en.rar_ from [here](https://mega.nz/folder/X
 Windows Defender may ask you to allow Vircom on your network, click Allow access (you'll need to be Admin for this).
 
 <p align="center">
-  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/485f7837-2bf9-4bfe-85f9-a8b57931a020" width=40% height=40%>
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/485f7837-2bf9-4bfe-85f9-a8b57931a020" width=50% height=50%>
 </p>
 
 You'll be then presented with this interface -> Click on the "Device" tab.
@@ -86,11 +86,15 @@ This is useful in case you want to protect your settings from being changed by s
 
 From the main page. click on the "Modify Key" button, insert old key ("123456") and insert the new one (twice), now hit OK.
 
-![image](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/ed1e6215-e0bc-494e-806d-7779de2144a7)
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/ed1e6215-e0bc-494e-806d-7779de2144a7" width=30% height=30%>
+</p>
 
 Now click on the "More Advanced Settings..." button and select the chechbox for "Modify settings will need key" option, under the "Fuction Selection" section.
 
-![image](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a)
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a" width=80% height=80%>
+</p>
 
 Hit OK again, and now press the "Modify Settings" button on the main page to save and exit, you'll be now prompted to insert the new "Key" (aka passkey).
 From now on you'll need to insert the "Key" whenever you make changes to your settings.

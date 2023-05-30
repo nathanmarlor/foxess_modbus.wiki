@@ -57,8 +57,9 @@ OPTIONAL: You can also enable the Multi-Host setting, not required for a simple 
 Hit the "OK" button (the Advanced Setting window will now close), and click on the "Modify Settings" button on the "Device Settings" window.
 Then click on "Restart Dev" and wait for it to restart and become available again, connect to it and verify that all settings have been accepted.
 
-OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will loose its settings (by clicking "Load Default").
-[It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
+OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will lose its settings (by clicking "Load Default").
+
+[NOTE: It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
 
 ## Firmware Upgrade:
 

@@ -39,7 +39,7 @@ A new window will appear, you'll see your new device listed - Double click on th
 
 And finally you are presented with the "Device Settings" window.
 
-OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at end of this guide.
+OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at end of this guide (search for the "Firmware Upgrade" appendix).
 
 Now, copy the following settings:
 <p align="center">
@@ -60,7 +60,7 @@ Then click on "Restart Dev" and wait for it to restart and become available agai
 OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will loose its settings (by clicking "Load Default").
 [It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
 
-# Firmware Upgrade:
+## Firmware Upgrade:
 
 From the "Device Settings" window, click on the Firmware/Config button (at the bottom).
 NOTE: You will find these same instructions on page 48-52 of the user manual you can find online (or [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w))
@@ -80,7 +80,7 @@ Hit Download again.
 Wait 30 seconds. Restart. Done. (you can verify the new FW has been flashed by going to the "Device Settings" window and check under the "Device Info" section that the "Firmware version" matches the one you just flashed).
 
 
-# Change device user & password ("Modify Key")
+## Change device user & password ("Modify Key")
 
 This is useful in case you want to protect your settings from being changed by someone else accessing the device on your network.
 
@@ -99,7 +99,7 @@ Now click on the "More Advanced Settings..." button and select the chechbox for 
 Hit OK again, and now press the "Modify Settings" button on the main page to save and exit, you'll be now prompted to insert the new "Key" (aka passkey).
 From now on you'll need to insert the "Key" whenever you make changes to your settings.
 
-[WIP]
+### [WIP]
 - Clear up confusion on Save/Load Default setting
 
 ________________________________________________________

@@ -51,7 +51,7 @@ Then click on "More Advanced Settings..." and enable the "Enable RS485 bus confl
 
 OPTIONAL: You can also enable the Multi-Host setting, not required for a simple single-inverter installation.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/4704172/230366542-2ee78ea6-aa1b-4399-b6e6-665a1e3709f7.png" width=100% height=100%>
+  <img src="https://user-images.githubusercontent.com/4704172/230366542-2ee78ea6-aa1b-4399-b6e6-665a1e3709f7.png" width=90% height=90%>
 </p>
 
 Hit the "OK" button (the Advanced Setting window will now close), and click on the "Modify Settings" button on the "Device Settings" window.
@@ -68,13 +68,13 @@ NOTE: You will find these same instructions on page 48-52 of the user manual you
 
 You will first need to upgrade the "Code file" (aka bin file). Select the "Code file download mode" radio button, this will enable the related subsection, select the bin file using the "..." button on the right (you can download it from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w)) and press Download button at the bottom.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/4704172/230363083-95d0d300-5cbd-4854-84f7-23e0f3b8ef51.png" width=100% height=100%>
+  <img src="https://user-images.githubusercontent.com/4704172/230363083-95d0d300-5cbd-4854-84f7-23e0f3b8ef51.png" width=80% height=80%>
 </p>
 
 Then wait about 30 seconds for the device to finish the flashing (LED stops blinking).
 Now select "Webpage directly download mode" radio button and select the folder containing the files (make sure you actually select the folder containing the files)
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/4704172/230364904-5fae82f5-7584-4bec-bce9-7d0cfac03e1c.png" width=100% height=100%>
+  <img src="https://user-images.githubusercontent.com/4704172/230364904-5fae82f5-7584-4bec-bce9-7d0cfac03e1c.png" width=80% height=80%>
 </p>
 
 Hit Download again.
@@ -94,7 +94,7 @@ From the main page. click on the "Modify Key" button, insert old key ("123456") 
 Now click on the "More Advanced Settings..." button and select the chechbox for "Modify settings will need key" option, under the "Fuction Selection" section.
 
 <p align="center">
-  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a" width=80% height=80%>
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a" width=90% height=90%>
 </p>
 
 Hit OK again, and now press the "Modify Settings" button on the main page to save and exit, you'll be now prompted to insert the new "Key" (aka passkey).

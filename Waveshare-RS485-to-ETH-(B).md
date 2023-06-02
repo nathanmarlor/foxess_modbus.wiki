@@ -2,17 +2,25 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 # Summary
 
-The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. There's also a version which supports power-over-ethernet.
-
-It has no known limitations. However, you will need to source your own power supply.
+The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. It has no known limitations, however, you will need to source your own power supply (9V-24V). An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24). There's also a version which supports power-over-ethernet: [Waveshare RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B)).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230366715-6557b754-9906-4a53-a716-0d0bcbfad8ad.png" width=30% height=30%>
 </p>
 
+Here you can find the [User Manual](https://www.waveshare.com/w/upload/4/4d/RS485-to-eth-b-user-manual-EN-v1.33.pdf).
+
 # Connections
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
+
+You can check if the device has successfully connected to your network by visiting [http://192.168.1.200/](http://192.168.1.200/) (or http://192.168.1.201/) and, if none of these work, please use VirCom (see below) to search for the device first to get the corresponding IP.
+
+The pinout of the device is clearly printed in the front label, you can't mess this up.
+
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/357240fd-2f37-4b4c-b2ba-3867d7dd340f" width=50% height=50%>
+</p>
 
 # Setup
 
@@ -21,7 +29,8 @@ You can set-up your device from the web interface (by simply browsing to the IP_
 I'll explain how to set it up using the tool.
 To do so, download the file _VirCom_en.rar_ from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w) (make sure that the device is hooked up to you home network first), extract it and run the executable.
 
-Windows Defender may ask you to allow Vircom on your network, click Allow access (you'll need to be Admin for this).
+
+Windows Defender may ask you to allow VirCom on your network, click Allow access (you'll need to be Admin for this).
 
 <p align="center">
   <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/485f7837-2bf9-4bfe-85f9-a8b57931a020" width=50% height=50%>
@@ -99,6 +108,23 @@ Now click on the "More Advanced Settings..." button and select the chechbox for 
 
 Hit OK again, and now press the "Modify Settings" button on the main page to save and exit, you'll be now prompted to insert the new "Key" (aka passkey).
 From now on you'll need to insert the "Key" whenever you make changes to your settings.
+
+NOTE: The Key is also the password for the web interface login.
+
+## Reset the device (Restore Factory Settings)
+
+**Method 1** - After power on, short the NC pin for 5 seconds:
+
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/76e649a3-f4d8-4efb-b534-a220b07039e0" width=30% height=30%>
+</p>
+
+**Method 2** - Get the default parameters and modify the settings:
+
+<p align="center">
+  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/0648e8dc-8355-437c-acae-d441f5a3ea17" width=90% height=90%>
+</p>
+
 
 ### [WIP]
 - Clear up confusion on Save/Load Default setting

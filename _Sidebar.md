@@ -17,4 +17,6 @@
   - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]
   - [[Setting Inverter modes using Automations]]
+- References
+  - [[Protocol Documents]]
 - [[FAQs]]

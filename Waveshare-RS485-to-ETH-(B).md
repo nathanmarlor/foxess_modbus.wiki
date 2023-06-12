@@ -125,6 +125,9 @@ NOTE: The Key is also the password for the web interface login.
   <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/0648e8dc-8355-437c-acae-d441f5a3ea17" width=90% height=90%>
 </p>
 
+# Troubleshooting
+
+If you can connect to the Waveshare but it cannot communicate with the inverter (HA gives "No response received, expected at least 4 bytes (0 received)" and modpoll gives "Reply time-out!"), you may need to factory reset the Waveshare, particularly if you have upgraded the firmware on it. See the instructions above.
 
 ### [WIP]
 - Clear up confusion on Save/Load Default setting

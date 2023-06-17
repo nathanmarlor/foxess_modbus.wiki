@@ -4,7 +4,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 The [RUNCCI-YUN USB to RS485 Converter](https://www.amazon.co.uk/RUNCCI-RS485-Converter-Adapter-Window/dp/B07K3V381Z) is a very cheap RS485 to USB converter.
 
-We're not sure what the capabilities of this device are, but we haven't had any reported issues.
+We haven't had any issues reported when using this adapter.
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/568104/231879484-5df49b8d-90d2-4813-b3a5-fc5f79def2de.png" width="30%"/>
@@ -18,14 +18,14 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 + Take a suitable length of spare UTP network cable and cut off the RJ-45 connectors on each end
 + Thread the network cable through the Meter/CT/RS485 connector nut, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside
-+ The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white + orange wires. Twist the conductors together in each wire separately. Fold or cut the remaining wires back to the sheath and tape them
-+ Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
++ The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white/orange wires. Twist the conductors together in each wire separately so they don't splay out as the insert them into the connector. Fold or cut the remaining wires back to the sheath and tape them
++ Connect the white/orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
 + Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="400">
 
 + Replace the Meter/CT/RS485 connector body and seal and tighten the nut, taking care not to rotate or damage the CT clamp or RS-485 cables or connections. Do not plug it back into your inverter until you have wired both ends
-+ At the other end, connect the white + orange wire to the RS-485 A input on the USB adapter
++ At the other end, connect the white/orange wire to the RS-485 A input on the USB adapter
 + Connect the orange wire to the RS-485 B input on the USB adatper
 + Plug in the Meter/CT/RS485 connector and power up the inverter
 + The USB adapter is not fragile but you should protect it and the wires from being accidentally damaged as you may lose your connection to the inverter.

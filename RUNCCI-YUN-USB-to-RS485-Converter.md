@@ -18,7 +18,7 @@ We're not sure what the capabilities of this device are, but we haven't had any 
 + Take a suitable length of spare UTP network cable and cut off the RJ-45 connectors on each end
 + Thread the network cable through the Meter/CT/RS485 connector nut, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside
-+ The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white + orange wires and twist the conductors together. Fold or cut the remaining wires back to the sheath and tape them
++ The cables are twisted pairs, each with a coloured wire and a white wire with the same colour stripe. Remove about 1cm of insulation from the orange and white + orange wires. Twist the conductors together in each wire separately. Fold or cut the remaining wires back to the sheath and tape them
 + Connect the white + orange wire to the 485A pin of the Meter/CT/RS485 connector (pin 4 for H1 inverter, pin 1 for H3 inverter)
 + Connect the orange wire to the 485B pin of the Meter/CT/RS485 connector (pin 3 for H1 inverter, pin 2 for H3 inverter)
 

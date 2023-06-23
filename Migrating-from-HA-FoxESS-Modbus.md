@@ -54,6 +54,10 @@ In configuration.yaml change your **sensor.feed_in_power** template as follows -
 ```
 _NB: the state: line has changed as the source sensor has changed from grid_ct to sensor.feed_in_
 
+In the very latest version of StealthChesnut modbus integration time period sensors have been configured, they will be in your configuration.yaml along with the sensors listed above - these should be removed (there are 4 of them with names "Time Period 1 - Start Time", "Time Period 1 - End Time", "Time Period 2 - Start Time", "Time Period 2 - End Time")
+
 Make sure that configuration.yaml is saved, and check the config is good by going to Developer Tools, and click 'CHECK CONFIGURATION' before you Restart Home Assistant
+
+After clicking 'restart' leave the Home Assistant for 5 minutes as the old modbus has been known to block shutdown, or simply wait and watch it restart correctly before proceeding.
 
 Now install the FoxESS modbus integration via HACS

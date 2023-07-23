@@ -1,16 +1,18 @@
 ## Introduction
 
-On the bottom of your FoxESS inverter is a large connector.
+On the bottom of your FoxESS H1 inverter is a large connector.
 
 <img src="https://user-images.githubusercontent.com/568104/232339125-34d1e046-f667-40db-bbb7-6eccb04db99a.png" width="500px"/>
 
-This has many smaller pins inside of it. Two of the pins are for the CT clamp, which should already be attached. Two of the remaining pins are for an RS485 connection, which lets you communicate directly with the inverter using Modbus. If you wire these pins to a Modbus to USB or Modbus to Ethernet adapter, this lets Home Assistant fetch data from your inverter, and even write some settings back to it.
+Other model inverters have a different connector layout, so check your manual. You are looking for the connector marked Meter/CT/RS485.
+
+The connector has many smaller pins inside of it. Two of the pins are for the Meter or CT clamp, which should already be attached. Two of the remaining pins are for an RS485 connection, which lets you communicate directly with the inverter using Modbus. If you wire these pins to a Modbus to USB or Modbus to Ethernet adapter, this lets Home Assistant fetch data from your inverter, and even write some settings back to it.
 
 This method of connection to your inverter is more powerful than [[Connecting a LAN cable|Direct Ethernet Connection to Inverter]]: there are some registers which are only available over RS485 (mainly around the BMS, and agent settings), and you can also write configuration settings back to the inverter, to change things like the Min/Max SoC, Work Mode, and charge periods. However, it's a little bit more fiddly and you'll have to spend a bit of money on an adapter.
 
 ## Preparation
 
-On the front panel of the inverter, go to Settings -> Communication -> RS485 -> Device ID and check the slave ID for the inverter is set to 247 (in some cases, it seems to default to 000). The password is "0000" if required.
+On the front panel of the inverter, go to Settings -> Communication -> RS485 -> Device ID and check the slave ID for the inverter is set to 247 (H3, for example, defaults to 000). The password is "0000" if required.
 
 You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232) voltages.
 
@@ -22,12 +24,12 @@ You'll also want a screwdriver set.
 
 First, turn off your inverter:
 
-NOTE: Turning off the inverter might cause some settings to get lost! On powering back on, if there are no error messages and status is 'Normal' but the inverter does not supply power, ensure the CT setting has not been lost ([video](https://www.youtube.com/watch?v=WoOPmAlFTuc)): Using the menus, Settings -> Feature -> Meter/CT - make sure it's set to CT and not Disable.
+NOTE: Turning off the inverter might cause some settings to get lost! On powering back on, if there are no error messages and status is 'Normal' but the inverter does not supply power, ensure the CT setting has not been lost ([video](https://www.youtube.com/watch?v=WoOPmAlFTuc)): Using the menus, Settings -> Feature -> Meter/CT - make sure it's set to CT if you have a CT clamp, or Meter if you have a CHINT meter and is not set to Disable.
 
-1. Your installer should have installed a big mains switch somewhere between your inverter and the fuse board, or perhaps on the fuse board itself, which should be clearly marked. Turn this off.
-2. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
-3. If you have batteries, turn off the BMS: press the power button then flip the circuit breakers off (to the left)
-4. Wait for 10 seconds.
+1. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
+2. If you have batteries, turn off the BMS: press the power button then flip the circuit breakers off (to the left)
+3. Turn off the AC / grid isolator, which should be clearly marked and located between your inverter and your main consumer board.
+4. Wait for 10 seconds and check the inverter has powered down and the front panel screen is dark.
 
 See the video by William Eccles here:
 
@@ -35,7 +37,7 @@ See the video by William Eccles here:
 
 ## Disassemble Clamp
 
-Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't tug the CT clamp cable too hard, as it might come out.
+Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't pull on the existing Meter/CT cable as it might come out.
 
 Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool you can use a pair of flathead screwdrivers.
 
@@ -71,6 +73,8 @@ Connect the other ends of the wires to your adapter. Make sure you get them the 
 
 Reassemble the clamp, and connect it back to your inverter, then power the inverter on:
 
-1. Flip the fuses on the BMS to the right, then press the power button
-2. Turn on the DC side of the inverter, doing the opposite of what you did to turn it off
-3. Turn on the AC side of the inverter
+1. Turn the AC / grid isolator back on
+2. Flip the DC breaker on the BMS to the right, then press the BMS power button
+3. Turn on the DC side of the inverter, doing the opposite of what you did to turn it off
+
+The inverter will power up. Check for any faults, check the Meter/CT setting (described above) and Start the inverter. It will run through a 60 second check sequence and then go into normal operating mode. Check the grid and load power shown in the app to confirm the Meter or CT clamp are operating as expected.

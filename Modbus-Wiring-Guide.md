@@ -3,6 +3,8 @@
 On the bottom of your FoxESS H1 inverter is a large connector.
 
 <img src="https://user-images.githubusercontent.com/568104/232339125-34d1e046-f667-40db-bbb7-6eccb04db99a.png" width="500px"/>
+<br><br>
+
 
 Other model inverters have a different connector layout, so check your manual. You are looking for the connector marked Meter/CT/RS485.
 
@@ -12,7 +14,7 @@ This method of connection to your inverter is more powerful than [[Connecting a 
 
 ## Preparation
 
-On the front panel of the inverter, go to Settings -> Communication -> RS485 -> Device ID and check the slave ID for the inverter is set to 247 (H3, for example, defaults to 000). The password is "0000" if required.
+On the front panel of the inverter, go to Settings -> Communication -> RS485 -> Device ID and check the slave ID for the inverter is set to 247 (H3, for example, defaults to 000). The default password is "0000".
 
 You'll need a Modbus to Ethernet/WiFi or Modbus to USB adapter, see the links in the sidebar to the right for some suggestions. You're welcome to use others, provided that they use the correct RS485 (not RS232) voltages.
 
@@ -24,7 +26,7 @@ You'll also want a screwdriver set.
 
 First, turn off your inverter:
 
-NOTE: Turning off the inverter might cause some settings to get lost! On powering back on, if there are no error messages and status is 'Normal' but the inverter does not supply power, ensure the CT setting has not been lost ([video](https://www.youtube.com/watch?v=WoOPmAlFTuc)): Using the menus, Settings -> Feature -> Meter/CT - make sure it's set to CT if you have a CT clamp, or Meter if you have a CHINT meter and is not set to Disable.
+NOTE: Turning off the inverter might cause some settings to get lost! On powering back on, if there are no error messages and status is 'Normal' but the inverter does not supply power, ensure the Meter/CT setting has not been lost ([video](https://www.youtube.com/watch?v=WoOPmAlFTuc)): Using the menus, Settings -> Feature -> Meter/CT - make sure it's set to CT if you have a CT clamp, or Meter if you have a CHINT meter and is not set to Disable.
 
 1. If your installer put a switch on the cables from your solar panels, turn this off. Otherwise, on the bottom left of your inverter is a switch to turn off the solar input: turn this until it clicks.
 2. If you have batteries, turn off the BMS: press the power button then flip the circuit breakers off (to the left)
@@ -77,4 +79,4 @@ Reassemble the clamp, and connect it back to your inverter, then power the inver
 2. Flip the DC breaker on the BMS to the right, then press the BMS power button
 3. Turn on the DC side of the inverter, doing the opposite of what you did to turn it off
 
-The inverter will power up. Check for any faults, check the Meter/CT setting (described above) and Start the inverter. It will run through a 60 second check sequence and then go into normal operating mode. Check the grid and load power shown in the app to confirm the Meter or CT clamp are operating as expected.
+The inverter will power up. Check for any faults, check the Meter/CT and RS485 slave ID settings (described above) and Start the inverter. It will run through a 60 second check sequence and then go into normal operating mode. Check the grid and load power shown in the app to confirm the Meter or CT clamp are operating as expected.

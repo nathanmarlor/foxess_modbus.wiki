@@ -50,7 +50,8 @@ In configuration.yaml change your **sensor.feed_in_power** template as follows -
       unique_id: foxess_inv1_feed_in_power
       device_class: "power"
       unit_of_measurement: "kW"
-      state: {{ states('sensor.feed_in') | float(default=0) }}
+      state: >
+          {{ states('sensor.feed_in') | float(default=0) }}
 ```
 _NB: the state: line has changed as the source sensor has changed from grid_ct to sensor.feed_in_
 

@@ -2,7 +2,13 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 # Summary
 
-The [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. It has no known limitations, however, you will need to source your own power supply (9V-24V). An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24). There's also a version which supports power-over-ethernet: [Waveshare RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B)).
+The Waveshare RS485 TO ETH comes in two variations. It is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. It has no known limitations. 
+
+- [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) requiring your own power supply.
+    - You will need to source your own power supply (9V-24V). 
+    - An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24).
+- [Waveshare RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B)) using power-over-ethernet.
+    - 802.1af/at 48v active auto-sensing. It is not Passive 24v PoE!
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230366715-6557b754-9906-4a53-a716-0d0bcbfad8ad.png" width=30% height=30%>
@@ -14,13 +20,22 @@ Here you can find the [User Manual](https://www.waveshare.com/w/upload/4/4d/RS48
 
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
-You can check if the device has successfully connected to your network by visiting [http://192.168.1.200/](http://192.168.1.200/) (or http://192.168.1.201/) and, if none of these work, please use VirCom (see below) to search for the device first to get the corresponding IP.
+You can check if the device has successfully connected to your network by visiting one of:
+- [http://192.168.1.200/](http://192.168.1.200/) 
+- [http://192.168.1.201/](http://192.168.1.201/)
+- If you have factory reset the device the IP may be in the 251-254 range [http://192.168.1.254/](http://192.168.1.254/) 
 
-The pinout of the device is clearly printed in the front label, you can't mess this up.
+If none of these work, (from Windows) please use VirCom (see below) to search for the device first, to get the corresponding IP.
 
-<p align="center">
-  <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/357240fd-2f37-4b4c-b2ba-3867d7dd340f" width=50% height=50%>
-</p>
+The pinout of the device is clearly printed in the front label, you can't mess this up. 
+- You connect two wires from the inverter **485B** & **485A** on the serial side. 
+- Ethernet from your network (+ 2 power wires if not PoE) on the other side.
+
+| Diagram | Installed (PoE version) |
+| --- | --- |
+|<img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/357240fd-2f37-4b4c-b2ba-3867d7dd340f" width=50% height=50%>|<img src="https://lh3.googleusercontent.com/pw/AIL4fc8wEGZH6xV3OAoabjY5hLl_9z0oyOYd9pBKk3gcgysXF88Pn78emsz9teRJoXgf8vQOShCiSZdzC8fIfshtScFoNimmkxAbnoEL8M2-zFt0c1Gm-k_ZAZ2_3ktz-Ymk_FI5PlQpDDsZAxJSmJZHGc26kg=w481-h759-s-no" width=50%/>|
+
+
 
 # Setup
 

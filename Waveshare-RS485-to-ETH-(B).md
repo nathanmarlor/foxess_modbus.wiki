@@ -33,7 +33,7 @@ The pinout of the device is clearly printed in the front label, you can't mess t
 
 | Diagram | Installed (PoE version) |
 | --- | --- |
-|<img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/357240fd-2f37-4b4c-b2ba-3867d7dd340f" width=50% height=50%>|<img src="https://lh3.googleusercontent.com/pw/AIL4fc8wEGZH6xV3OAoabjY5hLl_9z0oyOYd9pBKk3gcgysXF88Pn78emsz9teRJoXgf8vQOShCiSZdzC8fIfshtScFoNimmkxAbnoEL8M2-zFt0c1Gm-k_ZAZ2_3ktz-Ymk_FI5PlQpDDsZAxJSmJZHGc26kg=w481-h759-s-no" width=50%/>|
+|<img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/357240fd-2f37-4b4c-b2ba-3867d7dd340f" width=50% height=50%>|<img src="https://github.com/nathanmarlor/foxess_modbus/assets/655860/984ee914-773d-4c93-972a-f6d66354ade9" width=50% height=50%>|
 
 
 

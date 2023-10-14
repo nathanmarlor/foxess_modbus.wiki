@@ -7,9 +7,9 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
 | Feature | H1/AC1/AIO Direct LAN | H1/AC1/AIO RS485 | H3/AIO | KH |
 |--|:--:|:--:|:--:|:--:|
 | Read basic values | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Read BMS values | :x: | :heavy_check_mark: | :x: | :x: |
-| Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| Read fault codes | :x: | :x: | :heavy_check_mark: | :x: |
+| Read BMS values | :x: | :heavy_check_mark: | :x: | :heavy_check_mark: |
+| Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Read fault codes | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
-| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :x: | :x: |
+| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :x: | :heavy_check_mark: |
 

@@ -5,8 +5,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 The Waveshare RS485 TO ETH comes in two variations. It is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. It has no known limitations. 
 
 - [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) requiring your own power supply.
-    - You will need to source your own power supply (9V-24V). 
-    - An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24).
+    - You will need to source your own power supply (9V-24V). An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24).
 - [Waveshare RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B)) using power-over-ethernet.
     - 802.1af/at 48v active auto-sensing. It is not Passive 24v PoE!
 
@@ -21,14 +20,13 @@ Here you can find the [User Manual](https://www.waveshare.com/w/upload/4/4d/RS48
 Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
 You can check if the device has successfully connected to your network by visiting one of:
-- [http://192.168.1.200/](http://192.168.1.200/) 
-- [http://192.168.1.201/](http://192.168.1.201/)
-- If you have factory reset the device the IP may be in the 251-254 range [http://192.168.1.254/](http://192.168.1.254/) 
+- [http://192.168.1.200/](http://192.168.1.200/) or [http://192.168.1.201/](http://192.168.1.201/)
+- If you have factory reset the device, the IP may be in the 251-254 range [http://192.168.1.254/](http://192.168.1.254/) 
 
 If none of these work, (from Windows) please use VirCom (see below) to search for the device first, to get the corresponding IP.
 
-The pinout of the device is clearly printed in the front label, you can't mess this up. 
-- You connect two wires from the inverter **485B** & **485A** on the serial side. 
+The pinout of the device is clearly printed on the front label, you can't mess this up. 
+- You connect two wires from the inverter **485B** and **485A** on the serial side. 
 - Ethernet from your network (+ 2 power wires if not PoE) on the other side.
 
 | Diagram | Installed (PoE version) |
@@ -39,7 +37,7 @@ The pinout of the device is clearly printed in the front label, you can't mess t
 
 # Setup
 
-You can set-up your device from the web interface (by simply browsing to the IP_ADDRESS of the device) or use the dedicated tool (recommended).
+You can set up your device from the web interface (by simply browsing to the IP_ADDRESS of the device) or use the dedicated tool (recommended).
 
 I'll explain how to set it up using the tool.
 To do so, download the file _VirCom_en.rar_ from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w) (make sure that the device is hooked up to you home network first), extract it and run the executable.
@@ -56,14 +54,14 @@ You'll be then presented with this interface -> Click on the "Device" tab.
   <img src="https://user-images.githubusercontent.com/4704172/230362254-8221407c-390b-45cb-b0a2-3598fbda6f90.png" width=100% height=100%>
 </p>
 
-A new window will appear, you'll see your new device listed - Double click on this line.
+A new window will appear, and you'll see your new device listed - Double-click on this line.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230362469-ea9a39bb-3b25-4192-8372-e7702635055d.png" width=100% height=100%>
 </p>
 
-And finally you are presented with the "Device Settings" window.
+And finally, you are presented with the "Device Settings" window.
 
-OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at end of this guide (search for the "Firmware Upgrade" appendix).
+OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at the end of this guide (search for the "Firmware Upgrade" appendix).
 
 Now, copy the following settings:
 <p align="center">
@@ -81,41 +79,41 @@ OPTIONAL: You can also enable the Multi-Host setting, not required for a simple 
 Hit the "OK" button (the Advanced Setting window will now close), and click on the "Modify Settings" button on the "Device Settings" window.
 Then click on "Restart Dev" and wait for it to restart and become available again, connect to it and verify that all settings have been accepted.
 
-OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it will lose its settings (by clicking "Load Default").
+OPTIONAL: Click the "Save As Default" button to make these settings the default ones, this should help you to reconfigure the device in case it loses its settings (by clicking "Load Default").
 
-[NOTE: It's unclear to me where this settings are stored, so more test is needed to understand this feature completely.]
+[NOTE: It's unclear to me where these settings are stored, so more test is needed to understand this feature completely.]
 
 ## Firmware Upgrade:
 
 From the "Device Settings" window, click on the Firmware/Config button (at the bottom).
-NOTE: You will find these same instructions on page 48-52 of the user manual you can find online (or [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w))
+NOTE: You will find these same instructions on pages 48-52 of the user manual you can find online (or [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w))
 
 You will first need to upgrade the "Code file" (aka bin file). Select the "Code file download mode" radio button, this will enable the related subsection, select the bin file using the "..." button on the right (you can download it from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w)) and press Download button at the bottom.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230363083-95d0d300-5cbd-4854-84f7-23e0f3b8ef51.png" width=80% height=80%>
 </p>
 
-Then wait about 30 seconds for the device to finish the flashing (LED stops blinking).
-Now select "Webpage directly download mode" radio button and select the folder containing the files (make sure you actually select the folder containing the files)
+Then wait about 30 seconds for the device to finish the flashing (the LED stops blinking).
+Now select the "Webpage directly download mode" radio button and select the folder containing the files (make sure you actually select the folder containing the files)
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230364904-5fae82f5-7584-4bec-bce9-7d0cfac03e1c.png" width=80% height=80%>
 </p>
 
 Hit Download again.
-Wait 30 seconds. Restart. Done. (you can verify the new FW has been flashed by going to the "Device Settings" window and check under the "Device Info" section that the "Firmware version" matches the one you just flashed).
+Wait 30 seconds. Restart. Done. (you can verify the new FW has been flashed by going to the "Device Settings" window and checking under the "Device Info" section that the "Firmware version" matches the one you just flashed).
 
 
 ## Change device user & password ("Modify Key")
 
 This is useful in case you want to protect your settings from being changed by someone else accessing the device on your network.
 
-From the main page. click on the "Modify Key" button, insert old key ("123456") and insert the new one (twice), now hit OK.
+From the main page. click on the "Modify Key" button, insert the old key ("123456") and insert the new one (twice), hit OK.
 
 <p align="center">
   <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/ed1e6215-e0bc-494e-806d-7779de2144a7" width=30% height=30%>
 </p>
 
-Now click on the "More Advanced Settings..." button and select the chechbox for "Modify settings will need key" option, under the "Fuction Selection" section.
+Now click on the "More Advanced Settings..." button and select the checkbox for the "Modify settings will need key" option, under the "Function Selection" section.
 
 <p align="center">
   <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/da70235a-4919-4a07-83e1-fc2c81489a5a" width=90% height=90%>
@@ -128,7 +126,7 @@ NOTE: The Key is also the password for the web interface login.
 
 ## Reset the device (Restore Factory Settings)
 
-**Method 1** - After power on, short the NC pin for 5 seconds:
+**Method 1** - After powering on, short the NC pin for 5 seconds:
 
 <p align="center">
   <img src="https://github.com/nathanmarlor/foxess_modbus/assets/4704172/76e649a3-f4d8-4efb-b534-a220b07039e0" width=30% height=30%>
@@ -142,10 +140,10 @@ NOTE: The Key is also the password for the web interface login.
 
 # Troubleshooting
 
-If you can connect to the Waveshare but it cannot communicate with the inverter (HA gives "No response received, expected at least 4 bytes (0 received)" and modpoll gives "Reply time-out!"), you may need to factory reset the Waveshare, particularly if you have upgraded the firmware on it. See the instructions above.
+If you can connect to the Waveshare but it cannot communicate with the inverter (HA gives "No response received, expected at least 4 bytes (0 received)" and _modpoll_ gives "Reply time-out!"), you may need to factory reset the Waveshare, particularly if you have upgraded the firmware on it. See the instructions above.
 
 ### [WIP]
-- Clear up confusion on Save/Load Default setting
+- Clear up confusion on how to Save/Load Default settings.
 
 ________________________________________________________
 Guide created by Pietro Pasquero.

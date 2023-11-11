@@ -17,7 +17,7 @@ Here you can find the [User Manual](https://www.waveshare.com/w/upload/4/4d/RS48
 
 # Connections
 
-Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
+Connect the device to your inverter, follow the [[Modbus Wiring Guide]] and make sure to follow the [[RS485 Wiring Guidelines]], if you are in doubt about what cable to use.
 
 You can check if the device has successfully connected to your network by visiting one of:
 - [http://192.168.1.200/](http://192.168.1.200/) or [http://192.168.1.201/](http://192.168.1.201/)

@@ -20,5 +20,5 @@
   - [[Setting Inverter modes using Automations]]
 - References
   - [[Protocol Documents]]
-  - [[RS485-Wiring-Guidelines]]
+  - [[RS485 Wiring Guidelines]]
 - [[FAQs]]

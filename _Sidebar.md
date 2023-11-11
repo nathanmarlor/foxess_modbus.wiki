@@ -20,4 +20,5 @@
   - [[Setting Inverter modes using Automations]]
 - References
   - [[Protocol Documents]]
+  - [[S485-Wiring-Guidelines]]
 - [[FAQs]]

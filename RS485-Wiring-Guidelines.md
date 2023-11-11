@@ -16,7 +16,7 @@ Twisted pair cables reduce crosstalk between adjacent pairs and minimize signal 
 ### In practice...
 Following the guidelines above, here two examples of good and bad practices when wiring up your RS485 run when using an Ethernet cable.
 
-![Blank diagram](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/580a3ba8-9f17-4162-9b7d-cba040095a97)
+![Blank diagram (1)](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/fb6ae8e4-6083-4ff0-9dbd-2c8a1f61e1e1)
 
 **You can see how only one twisted pair has been used for the signal, and not 2 pairs.**
 

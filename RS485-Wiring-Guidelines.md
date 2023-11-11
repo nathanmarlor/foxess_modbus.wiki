@@ -33,5 +33,7 @@ _**The takeaway here is that the RS485 signal doesn't carry any power, so it doe
 
 Sources:
 1. Wikipedia RS-485 - https://en.wikipedia.org/wiki/RS-485
-2. T. C. Lloyd, "Data Communications Principles," Springer Science & Business Media, 2012.
-3. RS-485: Recommended Practice for Design and Installation, Belden Inc., https://www.belden.com/blog/industrial-ethernet/rs-485-recommended-practice-for-design-and-installation
+2. [TI - The RS-485 Design Guide (Rev. D)](https://www.ti.com/lit/an/slla272d/slla272d.pdf?ts=1699719468483)
+3. [ABB - RS-485 Design and install best practices](https://library.e.abb.com/public/19382ad529ef49f0803e1ec89fbbf6b3/LVD-EOTKN121U-EN_RS-485designandinstallbestpractices_REVA.pdf)
+4. [Parker - RS485 Communications Interface ](https://inverterdrive.com/file/6055-E100-00-Tech-Box-Manual-Modbus-RTU-RS485)
+5. [RS-422 and RS-485 Applications eBook](https://advantechfiles.blob.core.windows.net/cms/0a6e0562-79ad-4a40-9475-1a09bf341e01/Whitepaper%20%20PDF%20File/RS422-RS485-ApplicationNote_4218wp-eBook_SmallestFileSize.pdf)

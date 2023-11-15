@@ -16,9 +16,10 @@ Twisted pair cables reduce crosstalk between adjacent pairs and minimize signal 
 ### In practice...
 Following the guidelines above, here two examples of good and bad practices when wiring up your RS485 run when using an Ethernet cable.
 
-![Blank diagram (1)](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/fb6ae8e4-6083-4ff0-9dbd-2c8a1f61e1e1)
+![Blank diagram](https://github.com/nathanmarlor/foxess_modbus/assets/4704172/5b44a5b9-7d62-4f7a-a26e-36f6acd1f522)
 
 **You can see how only one twisted pair has been used for the signal, and not 2 pairs.**
+If you really feel you need to use 4 wires, either because you don't rely in the connection or you think it is to flimsy with just a single wire, at least use the 3rd option (labelled "OK WIRING"), that way you will at least retain the noise immunity properties.
 
 If you don't already have some Ethernet cable to spare, don't worry, there is another, more practical and less bulky, solution. Just twist 2 cable together (Check out [this video](https://www.youtube.com/watch?v=aMUFZZZR7d0&ab_channel=JohnPark) to learn how to easily obtain one with the help of a drill).
 

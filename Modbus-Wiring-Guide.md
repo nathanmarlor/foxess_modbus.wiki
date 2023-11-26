@@ -43,6 +43,8 @@ Disconnect the Meter/CT/RS485 connector shown in the image at the top of this pa
 
 Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool you can use a pair of flathead screwdrivers.
 
+![ct-connector-1](https://github.com/nathanmarlor/foxess_modbus/assets/568104/b7489685-efce-4a8e-bfab-eeb7321d3b27)
+
 <img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/acdd66a6-7448-4631-9473-3c6b43ccc920.jpg" width="300px"/>
 <img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/225702e8-e192-4baf-9013-5a8eef8d47d4.jpg" width="300px"/>
 <img src="https://github.com/nathanmarlor/foxess_modbus/assets/568104/599dcf26-2a1e-40a8-8886-d0bbf04b23d8.jpg" width="300px"/>

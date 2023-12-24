@@ -12,6 +12,7 @@ Therefore, this method is not recommended currently.
 
 <img src="https://user-images.githubusercontent.com/568104/232341421-f74d8dc0-64b0-40e5-854a-455f4741c47b.png" width="300px"/>
 
+
 Note that not all inverters have this connector. **Do not** connect to the BMS connector, and **do not** connect to the connectors marked "COM" or "DRM", even though they have a matching socket. See the manual which came with your inverter for details.
 
 <img src="https://user-images.githubusercontent.com/568104/232341577-e07f39a8-6c43-400e-9049-d2a5701db2af.png" width="300px"/>

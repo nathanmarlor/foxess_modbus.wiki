@@ -2,7 +2,11 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 ## Introduction
 
-Most H1 and H3 inverters have an ethernet socket on the bottom. The simplest way to connect Home Assistant to your inverter is by connecting a LAN cable directly to this socket.
+Most H1 inverters have an ethernet socket on the bottom. Prior to Manager Version 1.70, it was possible to connect to Home Assistant by connecting a LAN cable directly to this socket.
+
+However, this method has always been a bit unstable, and starting in Manager Version 1.70 FoxESS have disabled it. There is currently no indication that this will be re-enabled in future, and newer H1 models are missing this port entirely.
+
+Therefore, this method is not recommended currently.
 
 <img src="https://user-images.githubusercontent.com/568104/232341319-0d3a6af2-3f49-40ac-a098-f69cca19a715.png" width="500px"/>
 

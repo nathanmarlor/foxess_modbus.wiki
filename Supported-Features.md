@@ -11,5 +11,5 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
 | Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read fault codes | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
-| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark | :heavy_check_mark: |
+| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 

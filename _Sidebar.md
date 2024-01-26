@@ -14,6 +14,8 @@
     - [[RUNCCI YUN USB to RS485 Converter]]
     - [[Waveshare USB to RS485 (B)]]
     - [[Other|Other Serial Adapter]]
+- Integration Documentation
+  - [[Force Charge / Discharge]]
 - How-To Articles
   - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]

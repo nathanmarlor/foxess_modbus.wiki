@@ -33,7 +33,7 @@ The inverter allows integrations to programmatically control the input/output of
 This integration takes advantage of this by providing "Force Charge" and "Force Discharge" options under the "Work Mode" selector.
 This lets automations easily enable force charging and discharging.
 
-There are two controls "Force Charge Power" and "Force Discharge Power".
+There are two configurable parameters, "Force Charge Power" and "Force Discharge Power".
 This control the maximum charge/discharge power when using Force Charge and Force Discharge respectively.
 Note that this is the power through the inverter's AC interface, not the battery power nor the power drawn from / supplied to the grid.
 

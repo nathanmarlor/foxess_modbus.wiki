@@ -1,5 +1,3 @@
-# Force Charge / Discharge
-
 The inverters support a number of different ways to charge the battery from the grid, and discharge the battery to the grid. 
 
 ## Charge Periods

@@ -41,7 +41,7 @@ See the video by William Eccles here:
 
 Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't pull on the existing Meter/CT cable as it might come out.
 
-Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool you can use a pair of flathead screwdrivers.
+Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool, you can use a pair of flathead screwdrivers, or if you are fortunate enough to have access to a 3D printer can print yourself your very own H-shaped tool using [this](https://www.thingiverse.com/thing:6371390) model. 
 
 <img src="assets/ct-connector-1.jpeg" width="300px"/>
 <img src="assets/ct-connector-2.jpeg" width="300px"/>

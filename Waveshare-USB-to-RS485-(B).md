@@ -14,4 +14,6 @@ Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
 
 # Setup
 
-We don't have any instructions on setting up this device. If you have one, please consider editing this page to help others.
+No additional setup is required when installing on Raspberry Pi 4 running HAOS 11.4 (Home Assistant Operating System). Simply connect A+ and B- cables from your inverter to the USB dongle, plug the dongle into RPi4 USB and install the addon via HACS.
+
+We don't have any other instructions on setting up this device. If you have one, please consider editing this page to help others.

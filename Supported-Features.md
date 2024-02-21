@@ -7,11 +7,19 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
 | Feature | H1/AC1/AIO Direct LAN | H1/AC1/AIO RS485 | H3/AIO | KH/KA |
 |--|:--:|:--:|:--:|:--:|
 | Read basic values | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |
-| Read BMS values | :x: | :heavy_check_mark: | :x: | :heavy_check_mark: |
+| Read BMS values | :x: | :heavy_check_mark: | :x: | :x: |
 | Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read fault codes | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
-| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:*1 |
+| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Force Charge / Discharge | :heavy_check_mark:<sup>1,2</sup> | :heavy_check_mark: | :heavy_check_mark:<sup>2</sup> | :heavy_check_mark:<sup>2</sup> |
 
-*1 - KH series inverters on Manager firmware 1.16+ currently do not support input registers. FoxESS R&D aware and will be hopefully addressed in the next version. A temporary [patch](https://github.com/nathanmarlor/foxess_modbus/pull/512/commits/dab912da35e05078c3fb286ebdd55d94a490edbc) is in place to provide basic data access.
+<sup>1</sup> Force Charge / Discharge on the H1 LAN has the following restrictions:
+
+ * Work Mode is not available, so this is exposed as a "Force Charge Mode" combobox.
+ * Max SoC is not available. There is a separate "Force Charge Max SoC" sensor, and force charge will disable when the SoC reaches this value.
+ * Min SoC *is* respected by the inverter, but cannot be set over modbus.
+ * Since Work Mode is not available, when the Max Soc is reached, force charge will be disabled and the inverter will revert to its previous work mode (which may discharge the batteries).
+
+<sup>2</sup> If you Force Charge during the day, the inverter will prioritise energy drawn from the grid over PV energy, which means your PV generation will probably drop to 0. This is the same as FoxESS's "Force Charge" template, but different to standard Charge Periods.
 

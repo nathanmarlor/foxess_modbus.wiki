@@ -15,7 +15,7 @@
     - [[Waveshare USB to RS485 (B)]]
     - [[Other|Other Serial Adapter]]
 - Integration Documentation
-  - [[Force Charge / Discharge]]
+  - [[Force Charge and Discharge]]
 - How-To Articles
   - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]

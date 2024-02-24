@@ -10,8 +10,8 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
 | Read BMS values | :x: | :heavy_check_mark: | :x: | :x: |
 | Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read fault codes | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
 | Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
 | Force Charge / Discharge | :heavy_check_mark:<sup>1,2</sup> | :heavy_check_mark: | :heavy_check_mark:<sup>2</sup> | :heavy_check_mark:<sup>2</sup> |
 
 <sup>1</sup> Force Charge / Discharge on the H1 LAN has the following restrictions:

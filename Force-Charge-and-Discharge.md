@@ -13,16 +13,8 @@ Note that this is the power through the inverter's AC interface, not the battery
 The inverter will respect your configured Max Charge/Discharge current settings.
 Min Soc (On Grid) and Max SoC are also respected (except on the H1 over LAN).
 
-However, this mode comes with some limitations:
-
-* The inverter needs to be actively controlled by Home Assistant. If Home Assistant stops, the inverter will drop back into Feed-in First (from Force Discharge) or Back-up (from Force Charge).
-* Like the Mode Scheduler, the inverter will drop PV generation to zero when using Remote Control to force charge. This integration tries to compensate for this by reducing the charging power until PV generation recovers, however this is imperfect. For this reason, using Charge Periods to charge the battery may be preferable.
-
-Additionally, the H1 over LAN has some additional limitations:
-
-* Work Mode is not available for this inverter, so instead Force Charge / Discharge are exposed through a Force Charge selector.
-* Max Soc is not respected: the inverter will charge until the battery is full.
-
+However, this mode comes with some limitations, see [[Supported Features]].
+Additionally, fhe inverter needs to be actively controlled by Home Assistant: if Home Assistant stops, the inverter will drop back into Feed-in First (from Force Discharge) or Back-up (from Force Charge).
 
 ## Charge Periods
 

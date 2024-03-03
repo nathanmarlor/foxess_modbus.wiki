@@ -14,6 +14,7 @@
     - [[RUNCCI YUN USB to RS485 Converter]]
     - [[Waveshare USB to RS485 (B)]]
     - [[Other|Other Serial Adapter]]
+    - [[Savings Session Automation]]
 - Integration Documentation
   - [[Force Charge and Discharge]]
 - How-To Articles

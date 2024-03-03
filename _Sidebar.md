@@ -14,13 +14,13 @@
     - [[RUNCCI YUN USB to RS485 Converter]]
     - [[Waveshare USB to RS485 (B)]]
     - [[Other|Other Serial Adapter]]
-    - [[Savings Session Automation]]
 - Integration Documentation
   - [[Force Charge and Discharge]]
 - How-To Articles
   - [[Migrating from HA-FoxESS-Modbus]]
   - [[Octopus Energy Flux Tariff Automation]]
   - [[Setting Inverter modes using Automations]]
+  - [[Savings Session Automation]]
 - References
   - [[Protocol Documents]]
   - [[RS485 Wiring Guidelines]]

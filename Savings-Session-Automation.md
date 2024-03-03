@@ -107,7 +107,7 @@ Once you've created and saved the automation - you can now create the card for y
 ```
 type: entities
 entities:
-  - entity: automation.savings_session_trigger
+  - entity: automation.savings_session_automation
   - entity: input_boolean.savings_session_on_off
   - entity: input_boolean.savings_session_pre_charge_on_off
   - entity: input_datetime.savings_session_pre_charge_start

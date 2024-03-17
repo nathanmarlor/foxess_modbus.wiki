@@ -10,9 +10,9 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
 | Read BMS values | :x: | :heavy_check_mark: | :x: | :x: |
 | Read energy totals | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Read fault codes | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Read/write work mode, min/max SoC | :x: | :heavy_check_mark: | :heavy_check_mark:<sup>3</sup> | :heavy_check_mark: |
 | Read/write charge periods | :x: | :heavy_check_mark: | :x: | :x: |
-| Force Charge / Discharge | :heavy_check_mark:<sup>1,2</sup> | :heavy_check_mark: | :heavy_check_mark:<sup>2</sup> | :heavy_check_mark:<sup>2</sup> |
+| Force Charge / Discharge | :heavy_check_mark:<sup>1,2</sup> | :heavy_check_mark: | :heavy_check_mark:<sup>2,3</sup> | :heavy_check_mark:<sup>2</sup> |
 
 <sup>1</sup> Force Charge / Discharge on the H1 LAN has the following restrictions:
 
@@ -22,4 +22,6 @@ In some cases, these are due to restrictions on the inverter itself: the H1 expo
  * Since Work Mode is not available, when the Max Soc is reached, force charge will be disabled and the inverter will revert to its previous work mode (which may discharge the batteries).
 
 <sup>2</sup> If you Force Charge during the day, the inverter will prioritise energy drawn from the grid over PV energy, which means your PV generation will probably drop to 0. This is the same as FoxESS's "Force Charge" template, but different to standard Charge Periods.
+
+<sup>3</sup> Not supported by the AIO-H3 or Kuara H3.
 

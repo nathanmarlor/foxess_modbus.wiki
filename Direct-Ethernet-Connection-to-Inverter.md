@@ -8,7 +8,7 @@ H1 inverters have an ethernet socket on the bottom. Prior to Manager Version 1.7
 
 In addition, there are some registers which you can't access over the ethernet connector, particularly around the BMS and agent settings, and you're unable to write back settings such as Min/Max SoC, Work Mode, and charge periods.
 
-*Therefore, this method is not recommended currently. Instead, connect a [[modbus adapter to the RS485 connector|Modbus Wiring Guide]].*
+*Therefore, this method is no longer recommended. Instead, connect a [[modbus adapter to the RS485 connector|Modbus Wiring Guide]].*
 
 
 <img src="https://user-images.githubusercontent.com/568104/232341319-0d3a6af2-3f49-40ac-a098-f69cca19a715.png" width="500px"/>

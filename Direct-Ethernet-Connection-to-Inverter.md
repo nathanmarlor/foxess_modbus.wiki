@@ -2,13 +2,13 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 ## Introduction
 
-Most H1 inverters have an ethernet socket on the bottom. Prior to Manager Version 1.70, it was possible to connect to Home Assistant by connecting a LAN cable directly to this socket.
+H1 inverters have an ethernet socket on the bottom. Prior to Manager Version 1.70, it was possible to connect to Home Assistant by connecting a LAN cable directly to this socket.
 
-However, this method has always been a bit unstable, and starting in Manager Version 1.70 FoxESS have disabled it. There is currently no indication that this will be re-enabled in future, and newer H1 models are missing this port entirely.
+**However, this method has always been unstable, and starting in Manager Version 1.70 FoxESS have disabled it. There is no indication that this will be re-enabled in future, and newer H1 models are missing this port entirely.**
 
 In addition, there are some registers which you can't access over the ethernet connector, particularly around the BMS and agent settings, and you're unable to write back settings such as Min/Max SoC, Work Mode, and charge periods.
 
-Therefore, this method is not recommended currently. Instead, connect a [[modbus adapter to the RS485 connector|Modbus Wiring Guide]].
+*Therefore, this method is not recommended currently. Instead, connect a [[modbus adapter to the RS485 connector|Modbus Wiring Guide]].*
 
 
 <img src="https://user-images.githubusercontent.com/568104/232341319-0d3a6af2-3f49-40ac-a098-f69cca19a715.png" width="500px"/>

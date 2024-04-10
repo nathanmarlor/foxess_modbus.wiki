@@ -8,6 +8,7 @@
     - [[USR-TCP232-410s]]
     - [[USR-W610]]
     - [[Waveshare RS485 to ETH (B)]]
+    - [[Waveshare-RS485-to-Ethernet-Wifi-Gateway]]
     - [[Other|Other Ethernet Adapter]]
   - Modbus to USB adapters
     - [[DSD TECH SH-U10]]

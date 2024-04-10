@@ -11,7 +11,7 @@ The instructions below are directly copied from the USR W610 guide but work for 
 **IMPORTANT: After making changes and clicking "Restart" in the setup pages, you will need to power-cycle the device.**
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/568104/231866549-155a3fa0-e7a2-4296-b6ee-48bd8c2acac1.png" width="30%"/>
+ <img src="https://github.com/nathanmarlor/foxess_modbus/assets/56730846/dfb81b72-52c1-4ec4-adbb-6b71c1d339c0">
 </p>
 
 # Connections

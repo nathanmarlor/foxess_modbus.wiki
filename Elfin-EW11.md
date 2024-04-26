@@ -14,7 +14,7 @@ They are also available under a number of other brands, including:
 
 # Connections
 
-Connect the device to your inverter, [[see this guide|Modbus-Wiring-Guide]].
+To connect the device to your inverter, see the [[Modbus Wiring Guide|Modbus-Wiring-Guide]], but you should first follow the [setup steps](#setup) below.
 
 The device has a single ethernet port that provides power and serial communication, it is typically supplied with an ethernet cable that branches to a reset button and a 4 block connector which has two lines for power and two for data transfer (A & B lines). Power demand is 5v and not exceeding 1A so it can be powered using USB including the USB port on the inverter. Wiring for the connector can be seen below. 
 ![image](https://user-images.githubusercontent.com/114230187/236059506-dadfc22d-77d9-4086-a174-ad8317141b34.png)
@@ -25,7 +25,7 @@ For my installation I used a spare USB A cable I had, removed the end, cut a len
 
 Prior to connecting the device to the inverter start by configuring it with your Wifi network. Connect a power supply and the device should start up (a green light will appear on the ethernet port) in access point (AP) mode. An open wifi network will appear, connect to this. 
 
-With your browser navigate to 10.10.100.254 - the default username and password is 'admin'. 
+With your browser navigate to `10.10.100.254` - the default username and password is 'admin'. 
 
 Click System Settings:
 <img width="1275" alt="image" src="https://user-images.githubusercontent.com/114230187/236060790-7d4668d1-2a50-4889-9548-77a3595f4032.png">

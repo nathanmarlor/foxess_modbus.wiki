@@ -7,6 +7,7 @@ The Elfin EW11/EW11A RS485 Modbus to WiFi connector is neat, cheap RS485 to WiFi
 They are also available under a number of other brands, including:
 
 * Hyuduo Serial Device Server Rs485 to WiFi serial server
+* AYNEFY WiFi Serial Server, RS485 zu WiFi Serial Server
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/568104/235657484-9c3a3099-0d82-458d-b710-f7e1a1e71073.png" width="30%"/>

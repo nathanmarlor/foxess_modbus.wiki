@@ -17,7 +17,7 @@ They are also available under a number of other brands, including:
 
 To connect the device to your inverter, see the [[Modbus Wiring Guide|Modbus-Wiring-Guide]], but you should first follow the [setup steps](#setup) below.
 
-The device has a single ethernet port that provides power and serial communication, it is typically supplied with an ethernet cable that branches to a reset button and a 4 block connector which has two lines for power and two for data transfer (A & B lines). Power demand is 5v and not exceeding 1A so it can be powered using USB including the USB port on the inverter. Wiring for the connector can be seen below. 
+The device has a single ethernet port that provides power and serial communication, it is typically supplied with an ethernet cable that branches to a reset button and a 4 block connector which has two lines for power and two for data transfer (A & B lines). Power demand is 5v and not exceeding 1A so it can be powered using a USB power adapter or the USB port on the inverter (where available). Wiring for the connector can be seen below. 
 ![image](https://user-images.githubusercontent.com/114230187/236059506-dadfc22d-77d9-4086-a174-ad8317141b34.png)
 
 For my installation I used a spare USB A cable I had, removed the end, cut a length to use the signal wires from and used the rest to wire in the usb cable as a power supply. I wired the signal wires as in the guide linked above, connecting A & B to 3/4 on the Inverter COM port. 

@@ -14,7 +14,7 @@ We haven't had any issues reported when using this adapter.
 
 [[See this guide|Modbus-Wiring-Guide]] and follow the instructions below when wiring:
 
-+ Power off your inverter, remove the Meter/CT/RS485 connector and dis-assemble it using the blue H shaped tool supplied with your inverter, taking care not to damage the cable for your CT clamp
++ Stop your inverter by pressing and holding the front panel enter key. After it stops, remove the Meter/CT/RS485 connector and dis-assemble it using the blue H shaped tool supplied with your inverter, taking care not to damage the cable for your CT clamp
 + Take a suitable length of spare UTP network cable and cut off the RJ-45 connectors on each end
 + Thread the network cable through the Meter/CT/RS485 connector nut, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside
@@ -27,7 +27,7 @@ We haven't had any issues reported when using this adapter.
 + Replace the Meter/CT/RS485 connector body and seal and tighten the nut, taking care not to rotate or damage the CT clamp or RS-485 cables or connections. Do not plug it back into your inverter until you have wired both ends
 + At the other end, connect the white/orange wire to the RS-485 A input on the USB adapter
 + Connect the orange wire to the RS-485 B input on the USB adatper
-+ Plug in the Meter/CT/RS485 connector and power up the inverter
++ Plug in the Meter/CT/RS485 connector and restart the inverter by pressing and holding the enter key again. Wait until it finishes checking and starts normal operation to confirm all is ok.
 + The USB adapter is not fragile but you should protect it and the wires from being accidentally damaged as you may lose your connection to the inverter.
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" height="400">
 

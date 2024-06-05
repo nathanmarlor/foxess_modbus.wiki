@@ -16,7 +16,7 @@ We haven't had any issues reported when using this adapter.
 
 + Stop your inverter by pressing and holding the front panel Enter key. Confirm you want to stop by pressing Enter again.
 + After it stops, remove the Meter/CT/RS485 connector by pressing in the two tabs at top while pulling down.
-+ Unscrew the end collar and pull it back to release the cable from the seal. Dis-assemble the connector using the blue H shaped tool supplied with your inverter, and push the CT clamp cable through the seal to expose the connections. Pushing the cable in instead of pulling the connector back reduces the risk of damaging the comnections for your CT clamp.
++ Unscrew the end collar and pull it back to release the cable from the seal. Dis-assemble the connector using the blue H shaped tool supplied with your inverter, and push the CT clamp cable through the seal to expose the connections. Pushing the cable in instead of pulling the connector back reduces the risk of damaging the connections for your CT clamp.
 + Take a suitable length of spare UTP network cable and cut off the RJ-45 connectors on each end
 + Thread the network cable through the Meter/CT/RS485 connector collar, seal and body
 + Strip the outer sheath back about 5cm from each end to expose the wires, taking care not to damage the cables inside

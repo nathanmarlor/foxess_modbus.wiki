@@ -61,7 +61,7 @@ A new window will appear, and you'll see your new device listed - Double-click o
 
 And finally, you are presented with the "Device Settings" window.
 
-OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.486 - April 2023). If you so desire, check the appendix at the end of this guide (search for the "Firmware Upgrade" appendix).
+OPTIONAL: Right out of the bat, you can consider upgrading the firmware to the latest available at the moment (V1.490 - June 2024). If you so desire, check the appendix at the end of this guide (search for the "Firmware Upgrade" appendix).
 
 Now, copy the following settings:
 <p align="center">
@@ -88,7 +88,7 @@ OPTIONAL: Click the "Save As Default" button to make these settings the default 
 From the "Device Settings" window, click on the Firmware/Config button (at the bottom).
 NOTE: You will find these same instructions on pages 48-52 of the user manual you can find online (or [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w))
 
-You will first need to upgrade the "Code file" (aka bin file). Select the "Code file download mode" radio button, this will enable the related subsection, select the bin file using the "..." button on the right (you can download it from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w)) and press Download button at the bottom.
+You will first need to upgrade the "Code file" (aka BIN file). Select the "Code file download mode" radio button, this will enable the related subsection, select the bin file using the "..." button on the right (you can download it from [here](https://mega.nz/folder/Xd0TxbZA#ghhjmBHi8gJtsFgY4AkL8w)) and press Download button at the bottom.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230363083-95d0d300-5cbd-4854-84f7-23e0f3b8ef51.png" width=80% height=80%>
 </p>

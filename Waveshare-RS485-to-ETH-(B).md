@@ -5,7 +5,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 The Waveshare RS485 TO ETH comes in two variations. It is a cheap but powerful industrial RS485 to ModbusTCP converter, which connects over Ethernet. It has no known limitations. 
 
 - [Waveshare RS485 TO ETH (B)](https://www.waveshare.com/wiki/RS485_TO_ETH_(B)) requiring your own power supply.
-    - You will need to source your own power supply (9V-24V). An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well DDR-15L-24](https://www.meanwell-web.com/en-gb/dc-dc-ultra-slim-industrial-din-rail-converter-ddr--15l--24).
+    - You will need to source your own power supply (9V-24V). An easy option is to use a DC-DC Ultra slim Industrial DIN rail converter like the [Mean Well HDR-15-24](https://www.meanwell-web.com/en-gb/ac-dc-ultra-slim-din-rail-power-supply-input-range-hdr--15--24).
 - [Waveshare RS485 TO POE ETH (B)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B)) using power-over-ethernet.
     - 802.1af/at 48v active auto-sensing. It is not Passive 24v PoE!
 

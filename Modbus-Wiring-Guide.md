@@ -59,6 +59,11 @@ For the H1, you'll want to connect one wire to the "485A" connection (pin 4), an
 
 There are little grub screws on the sides of the pins.
 
+### H1-G2 Inverter with 16 pin connector
+
+If you have a 16-pin connector instead of the 8-pin connector, the pin-out is different but the connections remain the same: "RS485A" is pin 4 and "RS485B" is pin 3.
+
+![Screenshot 2024-07-19 102108](https://github.com/user-attachments/assets/1fa149a2-c05e-4961-813f-961065480975)
 
 ### H3 Inverter
 

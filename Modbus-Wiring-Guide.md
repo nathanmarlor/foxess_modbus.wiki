@@ -6,7 +6,7 @@ On the bottom of your FoxESS H1 inverter is a large connector.
 <br><br>
 
 
-Other model inverters have a different connector layout, so check your manual. You are looking for the connector marked Meter/CT/RS485.
+Other model inverters have a different connector layout, so check your manual. You are looking for the connector marked Meter/CT/RS485. Newer inverters may use a 16-pin square connector instead of the 8-pin round one.
 
 The connector has many smaller pins inside of it. Two of the pins are for the Meter or CT clamp, which should already be attached. Two of the remaining pins are for an RS485 connection, which lets you communicate directly with the inverter using Modbus. If you wire these pins to a Modbus to USB or Modbus to Ethernet adapter, this lets Home Assistant fetch data from your inverter, and even write some settings back to it.
 
@@ -37,11 +37,11 @@ See the video by William Eccles here:
 
 [![Video on disabling inverter power](http://img.youtube.com/vi/xBTtKaX-k14/0.jpg)](http://www.youtube.com/watch?v=xBTtKaX-k14)
 
-## Disassemble Clamp
+## Disassemble Connector
 
-Disconnect the Meter/CT/RS485 connector shown in the image at the top of this page. There's a clip on each side which you can push in, and it should pop off. Make sure that you don't pull on the existing Meter/CT cable as it might come out.
+Disconnect the Meter/CT/RS485 connector (shown in the image at the top of this page). There's a clip on each side which you can push in, and it should pop off. Make sure that you don't pull on the existing Meter/CT cable as you might break the existing wires.
 
-Next, you need to disassemble it. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool, you can use a pair of flathead screwdrivers, or if you are fortunate enough to have access to a 3D printer can print yourself your very own H-shaped tool using [this](https://www.thingiverse.com/thing:6371390) model. 
+Next, you need to disassemble the connector. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool, you can use a pair of flathead screwdrivers, or if you are fortunate enough to have access to a 3D printer can print yourself your very own H-shaped tool using [this](https://www.thingiverse.com/thing:6371390) model. 
 
 <img src="assets/ct-connector-1.jpeg" width="300px"/>
 <img src="assets/ct-connector-2.jpeg" width="300px"/>
@@ -49,7 +49,7 @@ Next, you need to disassemble it. Your installer may have left behind a small bl
 
 ## Connect cable
 
-This step depends on whether you've got a H1 or H3 inverter. **Check the manual which came with your inverter to be sure**, in case yours is different.
+This step depends on whether you've got a H1 or H3 inverter with an 8-pin or 16-pin connector. **Check the manual which came with your inverter to be sure**, in case yours is different.
 
 ### H1 Inverter
 

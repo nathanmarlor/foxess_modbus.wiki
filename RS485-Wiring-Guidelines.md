@@ -28,7 +28,7 @@ Notes:
 * If your system works fine with using a twisted pair (2 wires) for each line, that's great! You don't need to change the existing wiring if it's already working, but it is advisable to keep this knowledge in mind while extending the line or rewiring for any reason.
 
 
-_**The takeaway is that the RS485 signal doesn't carry any power, so it doesn't require any additional copper beyond a single wire of a twisted pair already has. Putting the two cables together will harm your system's performance and resiliency.**_
+_**The takeaway is that the RS485 signal doesn't carry any power, so it doesn't require any additional copper beyond what a single wire of a twisted pair already has. Using a twisted pair (2 wires) as a "single wire" will only harm your system's performance and resiliency.**_
 
 ***
 

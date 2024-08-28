@@ -94,7 +94,7 @@ You will first need to upgrade the "Code file" (aka BIN file). Select the "Code 
 </p>
 
 Then wait about 30 seconds for the device to finish the flashing (the LED stops blinking).
-Now select the "Webpage directly download mode" radio button and select the folder containing the files (make sure you actually select the folder containing the files)
+Now select the "Webpage directly download mode" radio button and select the folder containing the files (make sure you actually select the folder containing the files, you can get these by finding the "[configuration interface web file](https://files.waveshare.com/wiki/RS485-TO-ETH-B/Firmware/2043_waveshare_web_zx.zip)" section of the [waveshare wiki](https://www.waveshare.com/wiki/RS485_TO_ETH_B_burns_firmware))
 <p align="center">
   <img src="https://user-images.githubusercontent.com/4704172/230364904-5fae82f5-7584-4bec-bce9-7d0cfac03e1c.png" width=80% height=80%>
 </p>

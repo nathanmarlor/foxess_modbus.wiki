@@ -85,6 +85,8 @@ If you have a 16-pin connector instead of the 8-pin connector, the pin-out is di
 
 ![Screenshot 2024-07-19 102108](https://github.com/user-attachments/assets/1fa149a2-c05e-4961-813f-961065480975)
 
+Your installer may have left you with some pins into which you insert your wires. These pins are approximately 2cm in length and have red ends. Insert your wires into the red ends of the pins and the pins into the connector.
+
 ### H3 Inverter
 
 <img src="https://user-images.githubusercontent.com/568104/232340350-f4d8f183-8d63-45d5-9936-e4e1065d53c7.png" alt="H3 inverter manual screenshot" width="500px"/>

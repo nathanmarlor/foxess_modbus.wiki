@@ -41,11 +41,31 @@ See the video by William Eccles here:
 
 Disconnect the Meter/CT/RS485 connector (shown in the image at the top of this page). There's a clip on each side which you can push in, and it should pop off. Make sure that you don't pull on the existing Meter/CT cable as you might break the existing wires.
 
-Next, you need to disassemble the connector. Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool, you can use a pair of flathead screwdrivers, or if you are fortunate enough to have access to a 3D printer can print yourself your very own H-shaped tool using [this](https://www.thingiverse.com/thing:6371390) model. 
+Next, you need to disassemble the connector.
 
-<img src="assets/ct-connector-1.jpeg" width="300px"/>
-<img src="assets/ct-connector-2.jpeg" width="300px"/>
-<img src="assets/ct-connector-3.jpeg" width="300px"/>
+### H1 Inverter
+
+Your installer may have left behind a small blue H-shaped tool: slip two of the arms into the two slots on the body of the connector, which will push down on two little clips and let it open up. If you don't have this tool, you can use a pair of flathead screwdrivers, or if you are fortunate enough to have access to a 3D printer can print yourself your very own H-shaped tool using [this](https://www.thingiverse.com/thing:6371390) model. 
+
+<img src="/nathanmarlor/foxess_modbus/wiki/assets/ct-connector-1.jpeg" width="300px"/>
+<img src="/nathanmarlor/foxess_modbus/wiki/assets/ct-connector-2.jpeg" width="300px"/>
+<img src="/nathanmarlor/foxess_modbus/wiki/assets/ct-connector-3.jpeg" width="300px"/>
+
+### H1-G2 Inverter with 16 pin connector
+
+When fully disassembled, the connector looks like this:
+
+<img src="https://github.com/user-attachments/assets/8c856e29-0799-4fa9-8b5e-2bbb715aff8b" width="500px"/>
+
+Start by unscrewing the shell (the leftmost part in the above image) and pushing it down the cable.
+
+Then, looking inside the connector from its end, note that there is a small clip (highlighted in pink, below):
+
+<img src="https://github.com/user-attachments/assets/52ebee29-ad5f-40d7-ac3b-27307f010292" width="500px"/>
+
+Taking a small flat-head screwdriver, gently push the clip upwards to unlock the connector. Then, using some pliers, gently pull on that clip to remove the internals of the connector from the outer casing.
+
+To reassemble, reverse these steps. Note, if you cannot push the clip back into the locked position or insert the connector back into the inverter, you will have pushed the internals back into the outer casing in the wrong orientation. Remove the internals again, rotate the outer casing 180 degrees, then re-insert.
 
 ## Connect cable
 

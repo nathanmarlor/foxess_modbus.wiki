@@ -93,13 +93,20 @@ Your installer may have left you with some pins into which you insert your wires
 
 For the H3, you'll want to connect one wire to the "485A" connection (pin 1), and another to the "485B" connection (pin 2). These might also be called "Logger 485A" and "Logger 485B". **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
 
+### H3-Pro Inverter
+
+<img width="835" alt="Screenshot 2024-10-18 at 08 09 21" src="https://github.com/user-attachments/assets/c3d27472-0c70-4cf8-8dfc-96a524acd308">
+
+For the H3-Pro you'll want to connect one wire to the "EMS 485A" connection (pin 17), and another to the "EMS 485B" connection (pin 18). **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
+
+
+### Adapter 
+
 There are little grub screws on the sides of the pins.
 
 Example wiring for H1 below. Please note the poor wiring from the original installer (pin 8) for the CT clamp - if any of your pin connections need adjusting, now is the time to do it.
 
 ![ct-connector-h1](https://github.com/nathanmarlor/foxess_modbus/assets/34275825/f67b63c3-7bce-4e97-8966-2a7a296e0dd9)
-
-### Adapter 
 
 Connect the other ends of the wires to your adapter. Make sure you get them the right way around, see the pages linked in the sidebar for more info.
 

@@ -99,6 +99,11 @@ For the H3, you'll want to connect one wire to the "485A" connection (pin 1), an
 
 For the H3-Pro you'll want to connect one wire to the "EMS 485A" connection (pin 17), and another to the "EMS 485B" connection (pin 18). **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
 
+### KH series Inverter
+
+![KH inverter pinout](https://github.com/user-attachments/assets/e9a87eaf-f8dc-42da-b8e5-1d7db3046f14)
+
+The KH series uses the same connector as the H3, but with a different pinout. If you get the meter and RS485 pairs mixed up, you'll get the RS485 RX light flashing constantly on the Modbus adaptor.
 
 ### Adapter 
 

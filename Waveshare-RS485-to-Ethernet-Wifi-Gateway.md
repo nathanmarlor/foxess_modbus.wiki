@@ -2,9 +2,9 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 
 # Summary
 
-The [Wavehshare RS485 to Ethernet/Wifi Gateway](https://www.waveshare.com/rs485-to-wifi-eth.htm) is an RS485 to ModbusTCP converter which supports Ethernet and WiFi. Although widely recommended it has severe limitations (some of which can be mitigating by configuring it to use UDP, see below) and is more expensive than alternatives.
+The [Waveshare RS485 to Ethernet/Wifi Gateway](https://www.waveshare.com/rs485-to-wifi-eth.htm) is an RS485 to ModbusTCP converter which supports Ethernet and WiFi. 
 
-We do not recommend purchasing this device. However, it is DIN-rail mountable and tolerates a wide DC voltage input, which may offset the disadvantages. It will fit in a small Wylex 3-module enclosure with minor (non-destructive) modifications to the enclosure.
+It is DIN-rail mountable and tolerates a wide DC voltage input. It will fit in a small Wylex 3-module enclosure with minor (non-destructive) modifications to the enclosure.
 
 The instructions below are directly copied from the USR W610 guide but work for this device. 
 

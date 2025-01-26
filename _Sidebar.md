@@ -1,3 +1,4 @@
+- [[Supported Versions]]
 - [[Supported Features]]
 - Connecting to your inverter
   - [[Direct Ethernet Connection to Inverter]]

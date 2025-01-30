@@ -93,6 +93,8 @@ Your installer may have left you with some pins into which you insert your wires
 
 For the H3, you'll want to connect one wire to the "485A" connection (pin 1), and another to the "485B" connection (pin 2). These might also be called "Logger 485A" and "Logger 485B". **Do not** connect to "Meter 485A/B". Make sure you remember which is which, as you'll need to connect them the right way around to your adapter!
 
+Tip for users connecting the Elfin EW11 to an H3: You can use Pin 8 for DC (+) connection, and Pin 5 for DC (-) connection to the Elfin - so there's no need for a separate power source.
+
 ### H3-Pro Inverter
 
 <img width="835" alt="Screenshot 2024-10-18 at 08 09 21" src="https://github.com/user-attachments/assets/c3d27472-0c70-4cf8-8dfc-96a524acd308">

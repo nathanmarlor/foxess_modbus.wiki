@@ -5,6 +5,7 @@ _NOTE: This page is linked to from the setup wizard. Do not remove or rename!_
 The [RUNCCI-YUN USB to RS485 Converter](https://www.amazon.co.uk/RUNCCI-RS485-Converter-Adapter-Window/dp/B07K3V381Z) is a very cheap RS485 to USB converter.
 
 We haven't had any issues reported when using this adapter.
+EDIT: There have been a number of these units over the last few months that have worked for a few minutes and then crashed, it appears to be a batch quality problem as older units work fine - For now I would recommend using the DSD-TECH over this unit.
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/568104/231879484-5df49b8d-90d2-4813-b3a5-fc5f79def2de.png" width="30%"/>

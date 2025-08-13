@@ -7,13 +7,14 @@ We support a number of different manager versions for different models, but not 
 By default, this integration will try and talk to your inverter as if it was running the latest manager version. If you're running an older manager version, you can select an older version in the settings: go to Settings -> Devices & Services -> FoxESS - Modbus -> Configure -> Version settings.
 
 
-| Inverter | Supported by default | Selectable in settings |
-|---|---|---|
-| H1 G1 / AC1 / AIO | All | |
-| H1 G2 | v1.44 | All |
-| H3 | v1.80 | All |
-| AIO-H3 | v1.01 | All |
-| H3 Pro | v1.22 | All |
-| KH / KA | v1.33 | All |
+  | Inverter | Supported by default | Selectable in settings |
+  |---|---|---|
+  | H1 G1 / AC1 / AIO | All | |
+  | H1 G2 | v1.44 | All |
+  | H3 | v1.80 | All |
+  | AIO-H3 | v1.01 | All |
+  | H3 Pro | v1.22 | All |
+  | H3 SMART | All | |
+  | KH / KA | v1.33 | All |
 
 

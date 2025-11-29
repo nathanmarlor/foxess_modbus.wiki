@@ -11,6 +11,7 @@ By default, this integration will try and talk to your inverter as if it was run
   |---|---|---|
   | H1 G1 / AC1 / AIO | All | |
   | H1 G2 | v1.44 | All |
+  | H1 G2-WL | All | All |
   | H3 | v1.80 | All |
   | AIO-H3 | v1.01 | All |
   | H3 Pro | v1.22 | All |

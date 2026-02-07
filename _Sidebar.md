@@ -10,6 +10,7 @@
     - [[USR-W610]]
     - [[Waveshare RS485 to ETH (B)]]
     - [[Waveshare-RS485-to-Ethernet-Wifi-Gateway]]
+    - [[ESPHome]]
     - [[Other|Other Ethernet Adapter]]
   - Modbus to USB adapters
     - [[DSD TECH SH-U10]]

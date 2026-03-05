@@ -39,4 +39,6 @@ This is more powerful than Charge Periods, in that it lets you set up to 6 perio
 However, currently the Mode Scheduler can only be used from the FoxCloud website, and version 2 for the FoxCloud app.
 It is not possible to read or write the Mode Scheduler over Modbus.
 
-One limitation is that if you Force Charge during the day, your PV will probably drop to zero.
+One limitation with an Inverter with integral Battery and PV system is that if you Force Charge during the day, your PV will probably drop to zero. 
+
+If the ESS was retro fitted after the PV string(s), the Inverter will only control the battery, the feed from the PV string will connect to the Consumer Unit. This will then charge the battery and suppliment the Grid charge during day charging.

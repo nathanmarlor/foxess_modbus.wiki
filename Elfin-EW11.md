@@ -45,7 +45,7 @@ Check the device has connected to your network and for ease of administration it
 Configure the Communication Settings as follows:
 <img width="1106" alt="image" src="https://user-images.githubusercontent.com/114230187/236061408-c01d2ea5-8499-480c-a59c-5ab99f62e796.png">
 
-+Configure the Serial Settings as below; for **EW41**, set **Flow Control** to **Half Duplex** instead of **Disable**:
+Configure the Serial Settings as below; for **EW41**, set **Flow Control** to **Half Duplex** instead of **Disable**:
 <img width="1106" alt="image" src="https://user-images.githubusercontent.com/114230187/236061532-b10f193a-dab3-415a-90ec-2e4f6dac3cb4.png">
 
 After this the device should be ready to be connected to the Inverter. 
